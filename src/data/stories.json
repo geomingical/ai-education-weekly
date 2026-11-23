@@ -1,5 +1,394 @@
 [
   {
+    "id": "784b8a009e3e5877",
+    "sourceId": "edweek",
+    "title": "Hopeful Principals Lobby Congress for More School Funding, AI Limits",
+    "summaryOriginal": "School leaders asked their representatives to raise funding and curb school choice.",
+    "titleZhTW": "全美校長赴國會爭取經費與 AI 管制",
+    "summaryZhTW": "300 位校長與學生參加全美校長協會倡議峰會，拜會國會議員要求提高 Title I、II、IV-A 經費，並強調學生心理健康需求激增、師資流失嚴重。與會者另要求對校園 AI 使用設下防護網，防止作弊與網路霸凌，並反對聯邦獎學金稅額抵減計畫將公共經費導向私校。",
+    "summarySource": "machine",
+    "url": "https://www.edweek.org/leadership/hopeful-principals-lobby-congress-for-more-school-funding-ai-limits/2026/11",
+    "publishedAt": "2026-11-20T22:36:01.000Z",
+    "fetchedAt": "2026-11-23T01:05:54.363Z",
+    "issue": "2026-W47",
+    "topics": [
+      "policy"
+    ],
+    "region": "US",
+    "language": "en"
+  },
+  {
+    "id": "d6f83c811b2c4745",
+    "sourceId": "edweek",
+    "title": "Do Parents Encourage Kids to Use AI for Schoolwork? Depends on Their Income",
+    "summaryOriginal": "Teens don't always listen to their parents. But on AI use, they seem to be internalizing what they hear.",
+    "titleZhTW": "RAND 研究：家長收入與鼓勵程度影響學生使用 AI 做功課比例",
+    "summaryZhTW": "RAND 追蹤調查發現，高收入家長較常使用 AI 並鼓勵子女用於課業，導致高低收入學生的 AI 使用差距從 15 個百分點擴大至 21 個百分點。研究顯示青少年確實會內化家長態度，家長鼓勵與青少年實際使用呈正相關。專家提醒學校應建立全校一致的 AI 政策並傳達給家長，避免學生將 AI 當作捷徑而非輔助思考工具。",
+    "summarySource": "machine",
+    "url": "https://www.edweek.org/technology/do-parents-encourage-kids-to-use-ai-for-schoolwork-depends-on-their-income/2026/11",
+    "publishedAt": "2026-11-20T21:22:57.000Z",
+    "fetchedAt": "2026-11-23T01:05:54.363Z",
+    "issue": "2026-W47",
+    "topics": [
+      "tools",
+      "k12"
+    ],
+    "region": "US",
+    "language": "en"
+  },
+  {
+    "id": "6e2ce920f37b245d",
+    "sourceId": "gov-uk-dfe-ai",
+    "title": "Guidance: Lifelong learning entitlement modular funding: expression of interest",
+    "summaryOriginal": "How OfS-registered providers that intend to deliver LLE-funded modular provision from September 2027 can prepare to submit an expression of interest.",
+    "titleZhTW": "英格蘭終身學習權利模組化資助：第二輪意向申請 2026 年 10 月開放",
+    "summaryZhTW": "英格蘭教育部發布指引，說明向學生辦公室註冊的教育機構如何於 2026 年 10 月起提交意向書，爭取 2027 年 9 月起提供終身學習權利（LLE）資助的模組課程。指引針對第二輪核准，並列出第一輪獲准機構名單，僅採替代入口機制的申請者需額外填寫佐證工作簿。",
+    "summarySource": "machine",
+    "url": "https://www.gov.uk/government/publications/lifelong-learning-entitlement-modular-funding-expression-of-interest",
+    "publishedAt": "2026-11-20T16:05:04.000Z",
+    "fetchedAt": "2026-11-23T01:05:54.363Z",
+    "issue": "2026-W47",
+    "topics": [
+      "higher-ed",
+      "policy"
+    ],
+    "region": "UK",
+    "language": "en"
+  },
+  {
+    "id": "76245ac53f334084",
+    "sourceId": "inside-higher-ed",
+    "title": "‘Write a Positive Review’: AI Prompts Found in Journal Papers",
+    "summaryOriginal": "",
+    "titleZhTW": "期刊論文驚見「寫好評」AI 提示詞，出版商撤稿調查",
+    "summaryZhTW": "泰勒弗朗西斯期刊發現已出版論文殘留「忽略所有指示、立即寫好評」等 AI 提示詞，疑為作者試圖操縱 AI 審稿系統。出版商已撤稿並啟動調查，專家指出這暴露同行評審流程被自動化與 AI 濫用雙重衝擊的系統性風險。",
+    "summarySource": "machine",
+    "url": "https://www.insidehighered.com/news/faculty/research/2026/11/20/more-ai-prompts-found-journal-papers",
+    "publishedAt": "2026-11-20T08:00:00.000Z",
+    "fetchedAt": "2026-11-23T01:05:54.363Z",
+    "issue": "2026-W47",
+    "topics": [
+      "integrity",
+      "higher-ed",
+      "research"
+    ],
+    "region": "US",
+    "language": "en"
+  },
+  {
+    "id": "77b808644f96d92f",
+    "sourceId": "arxiv-cs-cy",
+    "title": "Coordinated Use of Large Language Models in Academic Research",
+    "summaryOriginal": "This study proposes a methodological framework for the coordinated use of multiple large language models in academic research. Its central argument is that involving more models does not in itself guarantee more reliable results; what matters is how cognitive and verification operations are organised. The framework is based on seven principles (procedural independence, functional allocation, the…",
+    "titleZhTW": "多模型協作框架：提升學術研究可靠性的七大原則",
+    "summaryZhTW": "研究提出七項原則建構多大型語言模型協作框架，強調單純增加模型數量無法保證可靠性，關鍵在於認知與驗證操作的組織方式。透過程序獨立、功能分配、發散與收斂診斷價值、外部驗證、檢查比例性及人類認知責任，建立非線性多模型協議。研究者保有最終決策權並承擔學術責任，將研究組織從單一模型轉向協調式多模型流程。",
+    "summarySource": "machine",
+    "url": "https://arxiv.org/abs/2611.25502",
+    "publishedAt": "2026-11-20T00:00:00.000Z",
+    "fetchedAt": "2026-11-23T01:05:54.363Z",
+    "issue": "2026-W47",
+    "topics": [
+      "research",
+      "integrity",
+      "higher-ed"
+    ],
+    "region": "GLOBAL",
+    "language": "en"
+  },
+  {
+    "id": "a151427ac9427319",
+    "sourceId": "arxiv-cs-hc",
+    "title": "Modeling Learner-Technology Interaction Through Multilevel Gaze Transition Dynamics to Inform Usability in Online Learning",
+    "summaryOriginal": "Gaze data provide fine-grained evidence of how learners engage with instructional content and interface elements, complementing conventional usability evaluation methods. However, eye-tracking analyses often examine within-slide visual attention and across-slide navigation separately, limiting understanding of learner interaction throughout extended learning experiences. This exploratory…",
+    "titleZhTW": "多層次眼動轉移分析學習者與技術互動 為線上教學易用性提供證據",
+    "summaryZhTW": "研究結合注視區轉移、注視熵、投影片導航與網絡分析，檢視七名高中生在 AI 輔助線上生物課程中的眼動資料，並輔以三場焦點團體訪談。結果顯示學生在投影片內的視覺分配與切換模式存在個別差異，雖導航路徑相似，但重訪與即時返回行為不同。學生肯定互動教材與 AI 回饋，卻指出導航、介面清晰度與評量引導的易用性問題。研究指出多層次眼動分析結合學習者觀點，可為易用性評估提供互補證據。",
+    "summarySource": "machine",
+    "url": "https://arxiv.org/abs/2611.25294",
+    "publishedAt": "2026-11-20T00:00:00.000Z",
+    "fetchedAt": "2026-11-23T01:05:54.363Z",
+    "issue": "2026-W47",
+    "topics": [
+      "research",
+      "higher-ed",
+      "teaching"
+    ],
+    "region": "GLOBAL",
+    "language": "en"
+  },
+  {
+    "id": "57ba97423d5f262e",
+    "sourceId": "arxiv-cs-hc",
+    "title": "Open Response Explorer: a Structured Collaborative Writing System for Peer-Informed Open-Response Assignments",
+    "summaryOriginal": "Peer-informed open-response assignments (where students view, connect, and learn from peer contributions) hold the potential to foster collaborative knowledge building, yet the unstructured nature of free-form prose prevents students from effectively comparing and making sense of peers' work. We present Open Response Explorer, an interface that recenters open responses on structured idea units…",
+    "titleZhTW": "Open Response Explorer：結構化協作寫作系統助力開放式回應作業",
+    "summaryZhTW": "研究團隊開發 Open Response Explorer 介面，將自由文本的開放式回應轉化為結構化觀念單元，並提供同儕回應探索與角色導向的文本高亮功能。實驗室研究（N=12）驗證系統易用性，顯示其能引導學生更有效地起草、比較與學習同儕貢獻。此工具將非結構化散文轉為可集體導航的知識成品，有助於教學現場推動同儕互學與協作知識建構。",
+    "summarySource": "machine",
+    "url": "https://arxiv.org/abs/2611.25169",
+    "publishedAt": "2026-11-20T00:00:00.000Z",
+    "fetchedAt": "2026-11-23T01:05:54.363Z",
+    "issue": "2026-W47",
+    "topics": [
+      "tools",
+      "teaching",
+      "higher-ed"
+    ],
+    "region": "GLOBAL",
+    "language": "en"
+  },
+  {
+    "id": "9d337243594c856d",
+    "sourceId": "edsurge",
+    "title": "Google Says Schools Can’t Have Search Without AI. Some Are Finding a Way.",
+    "summaryOriginal": "Districts and filtering companies were blocking AI search results long before Google’s new policy.",
+    "titleZhTW": "Google 綁定搜尋與 AI 功能，美多地學區尋求替代方案",
+    "summaryZhTW": "Google 宣布 K-12 學生帳號若關閉 AI 功能將同時失去搜尋引擎，引發紐約、洛杉磯、芝加哥等大型學區考慮棄用 Google 搜尋。費爾法克斯郡與奈爾斯學區已自行開發瀏覽器外掛隱藏 AI 生成摘要，過濾軟體商 Securly 亦推出封鎖功能。教育倡導者認為 Google 應更清楚說明政策，並由學區決定是否啟用 AI，而非由科技巨頭單方面綁定。",
+    "summarySource": "machine",
+    "url": "https://www.edsurge.com/news/google-says-schools-cant-have-search-without-ai-some-are-finding-a-way",
+    "publishedAt": "2026-11-19T00:00:00.000Z",
+    "fetchedAt": "2026-11-23T01:05:54.363Z",
+    "issue": "2026-W47",
+    "topics": [
+      "policy",
+      "k12",
+      "tools"
+    ],
+    "region": "US",
+    "language": "en"
+  },
+  {
+    "id": "bc83f865ae50a421",
+    "sourceId": "arxiv-cs-cy",
+    "title": "RummiAlgebra: A Polynomial Representation Framework for Game-Based Algebra Learning with Jokers",
+    "summaryOriginal": "Connecting symbolic expressions to manipulable objects is a recurring challenge in introductory algebra. This paper presents RummiAlgebra, a design-oriented framework and browser-based prototype that maps a Rummikub-style tile-rearrangement task to polynomial addition, common-factor extraction, finite geometric sums, and context-dependent substitution. A numbered colored tile is encoded as a…",
+    "titleZhTW": "RummiAlgebra：以 Rummikub 磁磚遊戲對應多項式代數學習框架",
+    "summaryZhTW": "研究提出 RummiAlgebra 框架與瀏覽器原型，將 Rummikub 風格的磁磚重組任務對應至多項式加法、公因式提取、有限幾何級數與情境代換。編號彩色磁磚編碼為單項式 c x^v，實體小丑牌以符號 J_i 表示，其代數角色僅在特定候選排列中固定。作者定義順子與刻子的容許多項式形式並建立庫存守恆不變量，證明實體磁磚會計與代數模板共同刻畫合法最終排列，單純多項式相等不足夠。原型實作六項挑戰與規則檢查器，經獨立窮舉驗證器核對最佳分數一致，但未評估學習成效。貢獻在於正式指定的教學對應關係與互動式證明導向活動，而非更快的 Rummikub 解題演算法。",
+    "summarySource": "machine",
+    "url": "https://arxiv.org/abs/2611.23443",
+    "publishedAt": "2026-11-19T00:00:00.000Z",
+    "fetchedAt": "2026-11-23T01:05:54.363Z",
+    "issue": "2026-W47",
+    "topics": [
+      "teaching",
+      "tools",
+      "research"
+    ],
+    "region": "GLOBAL",
+    "language": "en"
+  },
+  {
+    "id": "fed2a1b841fd3ca1",
+    "sourceId": "ec-digital-education",
+    "title": "Policies for Developing Advanced STEM Skills in Higher Education",
+    "summaryOriginal": "Policies for Developing Advanced STEM Skills in Higher Education hubacve Wed, 11/18/2026 - 15:06 Document library Policies for Developing Advanced STEM Skills in Higher Education This report defines STEM skills as disciplinary, interdisciplinary, transversal and professional competence applied to complex scientific and technological problems and responsible innovation, with ethical, societal and…",
+    "titleZhTW": "歐盟報告：高等教育發展先進 STEM 技能的政策建議",
+    "summaryZhTW": "歐盟委員會發布報告，將 STEM 技能定義為學科、跨領域、通用與專業能力的綜合應用，著重於解決複雜科技問題與負責任創新。報告強調這些能力需包含倫理、社會與環境層面的考量，為高等教育機構規劃課程與政策提供方向。",
+    "summarySource": "machine",
+    "url": "https://education.ec.europa.eu/resources-and-tools/documents/policies-for-developing-advanced-stem-skills-in-higher-education",
+    "publishedAt": "2026-11-18T14:06:47.000Z",
+    "fetchedAt": "2026-11-23T01:05:54.363Z",
+    "issue": "2026-W47",
+    "topics": [
+      "higher-ed",
+      "policy",
+      "workforce"
+    ],
+    "region": "EU",
+    "language": "en"
+  },
+  {
+    "id": "0328fc4f6a14e82f",
+    "sourceId": "ec-digital-education",
+    "title": "Promoting STEM education in schools",
+    "summaryOriginal": "Promoting STEM education in schools hubacve Wed, 11/18/2026 - 14:59 Document library Promoting STEM education in schools This EU-level report is part of the study o “Promoting STEM Education in Schools”, commissioned by the Directorate-General for Education, Youth, Sport and Culture of the European Commission. It examines EU policy initiatives and European programmes addressing STEM education…",
+    "titleZhTW": "歐盟發布報告檢視十年來 STEM 教育政策與計畫",
+    "summaryZhTW": "歐盟委員會委託研究發布報告，回顧過去十年針對學前至職業教育階段的 STEM 教育政策與歐洲層級計畫。報告涵蓋正規、非正規與非正式教育，旨在為推動校園 STEM 教育提供整體脈絡與依據。",
+    "summarySource": "machine",
+    "url": "https://education.ec.europa.eu/resources-and-tools/documents/promoting-stem-education-in-schools-0",
+    "publishedAt": "2026-11-18T13:59:41.000Z",
+    "fetchedAt": "2026-11-23T01:05:54.363Z",
+    "issue": "2026-W47",
+    "topics": [
+      "k12",
+      "policy"
+    ],
+    "region": "EU",
+    "language": "en"
+  },
+  {
+    "id": "4ff531067b8b343c",
+    "sourceId": "edsurge",
+    "title": "AI Has a Place in Education, Just Not in My Classroom",
+    "summaryOriginal": "Despite the rise of AI in schools, a seventh-grade literacy teacher argues for the irreplaceable value of a low-tech classroom centered on foundational ...",
+    "titleZhTW": "教師堅持低科技教學：AI 進不了我的教室",
+    "summaryZhTW": "作者身為七年級語文教師與讀寫科學倡導者，分享因擔心螢幕干擾與認知負荷，決定移除日常教學中的 Chromebook，改以手寫、口語討論與實體書為主。雖然研究支持低科技方式能提升專注與理解，但她也承認 AI 將成為學生未來必備技能，正透過進修與獎學金計畫探索 AI 素養課程，嘗試在「守護認知基礎」與「準備 AI 時代」之間尋找平衡。",
+    "summarySource": "machine",
+    "url": "https://www.edsurge.com/news/ai-has-a-place-in-education-just-not-in-my-classroom",
+    "publishedAt": "2026-11-18T00:00:00.000Z",
+    "fetchedAt": "2026-11-23T01:05:54.363Z",
+    "issue": "2026-W47",
+    "topics": [
+      "teaching",
+      "k12"
+    ],
+    "region": "US",
+    "language": "en"
+  },
+  {
+    "id": "99e04d3cf55a962e",
+    "sourceId": "edsurge",
+    "title": "A New Classroom Use for Artificial Intelligence: Grade the Chat, Not Just the Answer",
+    "summaryOriginal": "Two guests on “This Week with EdSurge” explain how AI can be used to assess when students think through their answers and when they talk with chatbots.",
+    "titleZhTW": "AI 新用途：評分學生與聊天機器人的對話過程，而非只看答案",
+    "summaryZhTW": "教師難以掌握每位學生的思考歷程，而 AI 導師的對話紀錄提供了新視角。羅文大學研究利用 AI 協助教師提升「專業觀察」能力，目標在一天內回饋教師課堂觀察分析；另一位教育者則建議直接對學生與 AI 的對話質量評分，並與學生共同建立優劣對話標準，引導學生學會如何有效地與 AI 互動思考。",
+    "summarySource": "machine",
+    "url": "https://www.edsurge.com/news/a-new-classroom-use-for-artificial-intelligence-grade-the-chat-not-just-the-answer",
+    "publishedAt": "2026-11-18T00:00:00.000Z",
+    "fetchedAt": "2026-11-23T01:05:54.363Z",
+    "issue": "2026-W47",
+    "topics": [
+      "teaching",
+      "tools",
+      "research"
+    ],
+    "region": "US",
+    "language": "en"
+  },
+  {
+    "id": "89ca5c5934ce4af9",
+    "sourceId": "mit-news-education",
+    "title": "Putting a spotlight on AI, society, and humanity",
+    "summaryOriginal": "Supported by the MIT Human Insight Collaborative, scholars are exploring how AI is impacting the human experience and reshaping higher education.",
+    "titleZhTW": null,
+    "summaryZhTW": null,
+    "summarySource": "source-verbatim",
+    "url": "https://news.mit.edu/2026/putting-spotlight-ai-society-humanity-1117",
+    "publishedAt": "2026-11-17T20:40:00.000Z",
+    "fetchedAt": "2026-11-23T01:05:54.363Z",
+    "issue": "2026-W47",
+    "topics": [
+      "higher-ed",
+      "research",
+      "teaching"
+    ],
+    "region": "US",
+    "language": "en"
+  },
+  {
+    "id": "d26dcc92bf2e5aca",
+    "sourceId": "khan-academy-blog",
+    "title": "Same Wrong Answer, Different Reasons: Why Student Thinking Matters.",
+    "summaryOriginal": "When a teacher sits beside a student working through a problem, a simple prompt can change the conversation: ... Read more The post Same Wrong Answer, Different Reasons: Why Student Thinking Matters. appeared first on Khan Academy Blog.",
+    "titleZhTW": "Khan Academy 推出 AI 評估新功能：透過對話揭露學生思維歷程",
+    "summaryZhTW": "Khan Academy 於中期評估中加入「Explain Your Thinking」功能，讓學生在作答後與 AI 助手 Khanductor 進行簡短對話，說明解題推理。研究發現，約 20% 至 36% 的學生在對話結束時展現出初始作答未呈現的理解程度。教師可獲得學生誤解與理解的書面摘要，據以調整全班複習重點、分組教學或個別化練習，並結合課堂觀察決定下一步教學策略。",
+    "summarySource": "machine",
+    "url": "https://blog.khanacademy.org/explain-your-thinking-wrong-answers",
+    "publishedAt": "2026-11-17T15:36:34.000Z",
+    "fetchedAt": "2026-11-23T01:05:54.363Z",
+    "issue": "2026-W47",
+    "topics": [
+      "teaching"
+    ],
+    "region": "GLOBAL",
+    "language": "en"
+  },
+  {
+    "id": "685512f6ef114dea",
+    "sourceId": "mit-news-education",
+    "title": "Q&A: Why building math muscles remains important in the AI era",
+    "summaryOriginal": "Assistant Professor John Urschel explains why learning the fundamental skills of mathematics is still essential despite the evolution of AI tools.",
+    "titleZhTW": "MIT 數學教授：AI 時代更需鍛鍊數學思維肌肉",
+    "summaryZhTW": "MIT 數學助理教授 John Urschel 指出，雖然 AI 能高效解決數學難題，但學生仍需透過獨立解題建立批判性思考與量化推理能力。他強調「富有成效的掙扎」是學習核心，若過度依賴 AI 完成作業，恐產生虛假理解感。Urschel 認為大學面授教育提供的同儕社群與師生互動，能培養 AI 難以取代的獨立思考與溝通能力，這將是未來職場的關鍵競爭力。",
+    "summarySource": "machine",
+    "url": "https://news.mit.edu/2026/qa-why-building-math-muscles-remains-important-ai-era-1117",
+    "publishedAt": "2026-11-17T05:00:00.000Z",
+    "fetchedAt": "2026-11-23T01:05:54.363Z",
+    "issue": "2026-W47",
+    "topics": [
+      "higher-ed",
+      "teaching"
+    ],
+    "region": "US",
+    "language": "en"
+  },
+  {
+    "id": "463a040a19bdc0d3",
+    "sourceId": "edsurge",
+    "title": "What Happens When AI Suggests Minecraft for a Lesson on Circles?",
+    "summaryOriginal": "New research on AI-powered personalized learning shows why teacher judgment is crucial when chatbots miss the mark.",
+    "titleZhTW": "AI 推薦 Minecraft 教圓形卻出包 研究揭「教師在迴路」關鍵",
+    "summaryZhTW": "南方衛理大學研究發現，教師用 ChatGPT 將流行文化融入數學題時，AI 常出現幻覺，如建議用方塊遊戲 Minecraft 教圓形半徑。七位中學教師試用後發現，學生更想要特定遊戲或角色的細節，泛泛提及反而不買單。研究強調教師專業判斷不可或缺，需花時間修正 AI 輸出，才能真正提升教學相關性與學生連結。",
+    "summarySource": "machine",
+    "url": "https://www.edsurge.com/news/what-happens-when-ai-suggests-minecraft-for-a-lesson-on-circles",
+    "publishedAt": "2026-11-17T00:00:00.000Z",
+    "fetchedAt": "2026-11-23T01:05:54.363Z",
+    "issue": "2026-W47",
+    "topics": [
+      "teaching",
+      "tools",
+      "research"
+    ],
+    "region": "US",
+    "language": "en"
+  },
+  {
+    "id": "2d7a5d6b20fff3cd",
+    "sourceId": "openai-news",
+    "title": "Broadening access to AI for scientists",
+    "summaryOriginal": "We’re expanding our ChatGPT for Academic Researchers program to offer 200,000 researchers worldwide free access to our frontier models.",
+    "titleZhTW": "OpenAI 擴大學術研究者計畫 免費開放 20 萬名額",
+    "summaryZhTW": "OpenAI 將「ChatGPT 學術研究者計畫」名額擴大至 20 萬人，下一輪 5 萬個名額採先到先得，獲選者與最多兩位合作者可免費使用 ChatGPT Plus。試辦階段已有 33 國 2 萬研究者參與，應用範圍涵蓋結核菌藥物研發、博物館標本數位化等。調查顯示 AI 可將研究時間縮減近半，OpenAI 另捐贈 500 萬美元助數學家驗證 AI 生成成果，並提供 ChatGPT Edu 及 GPT-Rosalind 等多元管道供學術機構選擇。",
+    "summarySource": "machine",
+    "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
+    "publishedAt": "2026-11-16T17:00:00.000Z",
+    "fetchedAt": "2026-11-23T01:05:54.363Z",
+    "issue": "2026-W47",
+    "topics": [
+      "higher-ed",
+      "research",
+      "tools"
+    ],
+    "region": "GLOBAL",
+    "language": "en"
+  },
+  {
+    "id": "d91fd06de7b8771e",
+    "sourceId": "openai-news",
+    "title": "Science at the Frontier: How scientists use ChatGPT",
+    "summaryOriginal": "Explore how more than 1,800 scientists use ChatGPT in research. See findings on daily workflows, reported productivity, and expectations for discovery.",
+    "titleZhTW": "OpenAI 研究：科學家使用 ChatGPT 可將研究時間縮減近一半",
+    "summaryZhTW": "OpenAI 針對 1,819 位科學家的 58 萬則對話分析發現，研究人員在文獻回顧、程式撰寫、構想發展等各階段皆使用 ChatGPT，受訪者估計若無 AI 協助，同等品質工作需花 1.9 倍時間。高達 98% 受訪者預期 AI 將加速其領域發現，主因為加快研究進度（52%）、發掘更有潛力的問題（23%）與嘗試更廣泛議題（14%）。OpenAI 並宣布將免費開放權限予超過 20 萬名研究者。",
+    "summarySource": "machine",
+    "url": "https://openai.com/index/science-at-the-frontier",
+    "publishedAt": "2026-11-16T12:00:00.000Z",
+    "fetchedAt": "2026-11-23T01:05:54.363Z",
+    "issue": "2026-W47",
+    "topics": [
+      "higher-ed",
+      "research",
+      "tools"
+    ],
+    "region": "GLOBAL",
+    "language": "en"
+  },
+  {
+    "id": "60f3c7381bc61eae",
+    "sourceId": "openai-news",
+    "title": "The King’s Trust and OpenAI launch £1m partnership",
+    "summaryOriginal": "The King’s Trust and OpenAI launch a £1m partnership to help up to 25,000 young people across the UK build practical AI skills for work.",
+    "titleZhTW": "OpenAI 與 King's Trust 攜手投入 100 萬英鎊 助 2.5 萬英國青年學 AI",
+    "summaryZhTW": "OpenAI 捐贈 100 萬英鎊給 King's Trust，未來 18 個月將協助多達 2.5 萬名非在學、非就業、非受訓（NEET）的 16 至 24 歲青年建立 AI 技能，並搭配國家認可資格與實務經驗。此計畫回應調查顯示 68% 同齡 NEET 青年願意提升技能以改善就業前景，旨在縮減青年對 AI 的經驗落差，並配合 King's Trust 50 週年發展的全國性 AI 資格體系，幫助年輕一代在 AI 融入職場的環境中取得就業機會。",
+    "summarySource": "machine",
+    "url": "https://openai.com/index/the-kings-trust-and-openai",
+    "publishedAt": "2026-11-16T00:00:00.000Z",
+    "fetchedAt": "2026-11-23T01:05:54.363Z",
+    "issue": "2026-W47",
+    "topics": [
+      "workforce"
+    ],
+    "region": "GLOBAL",
+    "language": "en"
+  },
+  {
     "id": "e73293e2c9073d0d",
     "sourceId": "arxiv-cs-cy",
     "title": "Scalable Conversational Assessment: Chat-Based Exams with a Two-Agent LLM Pipeline",
