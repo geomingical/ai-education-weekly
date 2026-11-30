@@ -1,5 +1,338 @@
 [
   {
+    "id": "c78a052c6756012c",
+    "sourceId": "gov-uk-dfe-ai",
+    "title": "New curriculum makes school unmissable and builds vital skills",
+    "summaryOriginal": "Expert-led reforms will raise standards and stretch every child, applying the science of learning across subjects to inspire a love of learning.",
+    "titleZhTW": "英國推新課綱增設職業 GCSE 強化實務技能",
+    "summaryZhTW": "英國政府宣布新一代課綱改革，將新增工程、機器人、AI、創意產業等職業類 GCSE，並強化現有實務科目評核，讓技職教育與學術課程享同等地位。改革同時精簡課綱內容，騰出空間加入太空科學、氣候變遷、金融素養等主題，並調整 Progress 8 指標鼓勵學生修習更多元資歷。新課綱將於 2027 年夏季發布，2028 年起教學，職業 GCSE 2029 年分階上路，旨在讓每位學生都能找到通往就業、升學或訓練的清晰路徑。",
+    "summarySource": "machine",
+    "url": "https://www.gov.uk/government/news/new-curriculum-makes-school-unmissable-and-builds-vital-skills",
+    "publishedAt": "2026-11-30T00:10:06.000Z",
+    "fetchedAt": "2026-11-30T01:06:16.790Z",
+    "issue": "2026-W49",
+    "topics": [
+      "policy",
+      "k12",
+      "teaching"
+    ],
+    "region": "UK",
+    "language": "en"
+  },
+  {
+    "id": "6235469516041e98",
+    "sourceId": "pansci",
+    "title": "美中AI晶片戰！為什麼美國出新模型，中國總能很快追上？| 思想實驗室 Video Podcast ep134：ft.台大資訊工程學系客座教授 黃泰一",
+    "summaryOriginal": "台灣靠晶片與伺服器在 AI 熱潮中大賺「鏟子財」，但接下來呢？台大資工系客座教授黃泰一剖析美中 AI 差距為何因「模型蒸餾」難以拉開、AI 鐮刀如何從軟體砍向晶片設計，以及台灣如何從智慧醫療與教育轉型中，累積抄不走的實力。",
+    "titleZhTW": "台大教授黃泰一：AI晶片戰下台灣產業與教育雙重挑戰",
+    "summaryZhTW": "台大資工系客座教授黃泰一指出，美國限制晶片出口仍難阻中國透過模型蒸餾與工程最佳化快速追趕；台灣雖受惠晶片需求帶動GDP成長，卻面臨泡沫破裂與AI取代初階工程師、IC設計師的雙重風險。他建議台灣短期以開源模型建構主權AI掌握在地知識，長期深耕智慧醫療等垂直領域打造可複製出海的服務模式。在教育面，黃泰一強調大學應從考試解題轉向培養判讀AI輸出的硬實力與指揮AI代理人協作的軟實力；企業導入AI則需通過主管親自使用、業務單位主導、Token列入預算三項指標驗證轉型誠意。",
+    "summarySource": "machine",
+    "url": "https://pansci.asia/archives/382944",
+    "publishedAt": "2026-11-29T10:00:31.000Z",
+    "fetchedAt": "2026-11-30T01:06:16.790Z",
+    "issue": "2026-W48",
+    "topics": [
+      "higher-ed",
+      "workforce",
+      "policy"
+    ],
+    "region": "TW",
+    "language": "zh-tw"
+  },
+  {
+    "id": "363585e1483e5c04",
+    "sourceId": "gov-uk-dfe-ai",
+    "title": "Major National Curriculum overhaul to “equip young people for their fast-changing future, not some bygone past” with the knowledge, skills, know-how and application they need to succeed in the modern world",
+    "summaryOriginal": "Modernised curriculum to help young people navigate a fast-changing, technological world, with digital, media and financial literacy embedded throughout and new, compulsory citizenship from primary school.",
+    "titleZhTW": "英國大改國定課程：強化口語、數位素養與公民教育，備戰 AI 時代",
+    "summaryZhTW": "英國教育部宣布一代一次的課程大改革，新增小六口語法定評量、強化公民與金融素養，並將辨識錯誤資訊、演算法偏見與 AI 內容納入各學習階段。電腦科學 GCSE 更新加入資料與 AI 實作，職業與創意科目增加新途徑，並恢復關鍵階段 3 三年制，讓學生在 14 歲前探索更廣泛課程，建立扎實基礎與適應未來職場所需的溝通、判斷與實作能力。",
+    "summarySource": "machine",
+    "url": "https://www.gov.uk/government/news/major-national-curriculum-overhaul-to-equip-young-people-for-their-fast-changing-future-not-some-bygone-past-with-the-knowledge-skills-know-how-and-ap",
+    "publishedAt": "2026-11-29T08:52:41.000Z",
+    "fetchedAt": "2026-11-30T01:06:16.790Z",
+    "issue": "2026-W48",
+    "topics": [
+      "policy",
+      "k12",
+      "teaching"
+    ],
+    "region": "UK",
+    "language": "en"
+  },
+  {
+    "id": "56a7d76365929398",
+    "sourceId": "gov-uk-dfe-ai",
+    "title": "Curriculum overhaul to put reading at its heart",
+    "summaryOriginal": "Dedicated time for reading for pleasure embedded across primary and secondary to capture a love of reading, with new statutory reading check in year 8",
+    "titleZhTW": "英國教育部大修課綱以閱讀為核心 設法定八年級閱讀檢核",
+    "summaryZhTW": "英國教育部宣佈十多年來首次大幅修訂國家課綱，將閱讀與閱讀樂趣列為核心支柱，要求小學每日、中學每週固定安排閱讀時間，並新增法定八年級閱讀檢核以早期識別需支援學生。政府目標在 2035 年前將弱勢閱讀差距減半，並讓達標學生比例達 80%，同時投入 65 萬英鎊將「全國閱讀年」轉為永久性的「全國閱讀運動」，提供教師資源與專業發展，推動校園閱讀文化。",
+    "summarySource": "machine",
+    "url": "https://www.gov.uk/government/news/curriculum-overhaul-to-put-reading-at-its-heart",
+    "publishedAt": "2026-11-28T10:41:27.000Z",
+    "fetchedAt": "2026-11-30T01:06:16.790Z",
+    "issue": "2026-W48",
+    "topics": [
+      "policy",
+      "k12",
+      "teaching"
+    ],
+    "region": "UK",
+    "language": "en"
+  },
+  {
+    "id": "28a9f9e98dc94f5d",
+    "sourceId": "gov-uk-dfe-ai",
+    "title": "National school breakfast club programme",
+    "summaryOriginal": "Continued support for participating schools post-programme closure.",
+    "titleZhTW": "英國全國學校早餐計畫結束，小學轉免費早餐俱樂部、中學獲直撥經費",
+    "summaryZhTW": "全國學校早餐計畫（NSBP）於 2026 年 7 月 31 日結束。所有參與計畫的小學自 2026 年 9 月起可加入免費早餐俱樂部；中學則在 2026/27 學年獲得教育部依過往支出核算的第 14 條直接補助金，分兩期撥付，學校須用於支付 75% 的早餐食材與運送成本，學生不負擔費用。所有早餐供應必須符合學校飲食標準，政府並將於 2027 年 9 月實施獨立的早餐營養標準。",
+    "summarySource": "machine",
+    "url": "https://www.gov.uk/guidance/national-school-breakfast-club-programme",
+    "publishedAt": "2026-11-27T12:18:53.000Z",
+    "fetchedAt": "2026-11-30T01:06:16.790Z",
+    "issue": "2026-W48",
+    "topics": [
+      "policy",
+      "k12"
+    ],
+    "region": "UK",
+    "language": "en"
+  },
+  {
+    "id": "a8582144e8edbc82",
+    "sourceId": "gov-uk-dfe-ai",
+    "title": "Transparency data: National Careers Service: course directory",
+    "summaryOriginal": "The course directory contains information on courses offered by learning providers who are publicly funded to deliver courses in England.",
+    "titleZhTW": "英格蘭國家職業服務公開課程目錄資料",
+    "summaryZhTW": "英國教育部透明化發布英格蘭公開資助學習機構的課程目錄資料，涵蓋超過 2,700 間學院、學校與訓練機構的課程資訊，適用對象包含 16 至 18 歲青少年與成人。資料每月更新，提供 CSV 格式供自動化處理，並備有 Excel 版本以利無障礙存取，教育工作者與職涯輔導人員可利用此開放資料協助學生查詢課程選項。",
+    "summarySource": "machine",
+    "url": "https://www.gov.uk/government/publications/national-careers-service-course-directory",
+    "publishedAt": "2026-11-27T11:01:47.000Z",
+    "fetchedAt": "2026-11-30T01:06:16.790Z",
+    "issue": "2026-W48",
+    "topics": [
+      "policy",
+      "workforce"
+    ],
+    "region": "UK",
+    "language": "en"
+  },
+  {
+    "id": "8fa24a70fd127976",
+    "sourceId": "gov-uk-dfe-ai",
+    "title": "Official Statistics: Survey of Childcare and Early Years Providers: 2026",
+    "summaryOriginal": "Statistics on the characteristics of early years providers in England.",
+    "titleZhTW": "英格蘭幼兒照顧與早期教育機構調查：2026 年官方統計預告",
+    "summaryZhTW": "英國教育部預告將於 2027 年 2 月發布 2026 年度英格蘭幼兒照顧與早期教育機構特徵的官方統計。此統計將提供機構屬性、規模與服務型態等基礎資料，供政策制定與現場規劃參考。",
+    "summarySource": "machine",
+    "url": "https://www.gov.uk/government/statistics/announcements/survey-of-childcare-and-early-years-providers-2026",
+    "publishedAt": "2026-11-26T16:11:02.000Z",
+    "fetchedAt": "2026-11-30T01:06:16.790Z",
+    "issue": "2026-W48",
+    "topics": [
+      "policy",
+      "k12"
+    ],
+    "region": "UK",
+    "language": "en"
+  },
+  {
+    "id": "ab964e12f7c1039a",
+    "sourceId": "ec-digital-education",
+    "title": "How much public expenditure goes on education?",
+    "summaryOriginal": "How much public expenditure goes on education? holbobe Thu, 11/26/2026 - 15:12 Almost one euro in every ten spent by EU countries goes to education, but this is below pre-pandemic levels. Charts of the month This is part of a 'Chart of the month' series around data and analysis on education and skills in the EU. The dataThe European Commission’s “Investing in Education 2026” paper shows that…",
+    "titleZhTW": "歐盟公共教育支出佔比下降 歐盟委員會籲優先投資人力資本",
+    "summaryZhTW": "歐盟委員會最新分析指出，教育支出佔公共總支出比例持續下降，但教育屬促進成長的支出項目，對提升歐盟競爭力、勞動生產力與創新至關重要。報告強調支出品質同樣關鍵，教師素質、幼兒教育與完善基礎建設是改善學習成效的有效槓桿。2021-2027 年歐盟預算編列 1,500 億歐元支持教育與技能，未來財政框架將持續強化人力資本投資，並配合改革提升資源使用效益。",
+    "summarySource": "machine",
+    "url": "https://education.ec.europa.eu/resources-and-tools/data-and-analysis-on-education-and-skills/key-trends-in-education/public-expenditure-on-education",
+    "publishedAt": "2026-11-26T14:12:19.000Z",
+    "fetchedAt": "2026-11-30T01:06:16.790Z",
+    "issue": "2026-W48",
+    "topics": [
+      "policy"
+    ],
+    "region": "EU",
+    "language": "en"
+  },
+  {
+    "id": "08b13710b9267032",
+    "sourceId": "pansci",
+    "title": "這樣炸薯條超級好吃？科學家登上細胞內的小星球【泛科學NEWS EP73】",
+    "summaryOriginal": "想吃外酥內軟又低油的薯條，加點微波就行？科學家打造微波油炸機破解吸油關鍵！本期科學新聞還帶你登上細胞內的溶小體，看臺灣團隊如何找到控制離子通道的「醣分子煞車」；並揭曉臺灣法律 AI 評測、遊蕩犬對原生食肉動物的影響，以及長期缺錢與大腦老化的關聯。",
+    "titleZhTW": "微波油炸降低薯條含油量 台大團隊解析溶小體離子通道煞車機制",
+    "summaryZhTW": "伊利諾大學與華盛頓州立大學研發微波同步油炸技術，能縮短炸製時間並降低薯條含油量 3% 至 33%。台大醫學院團隊發現溶小體離子通道 TPC2 上的醣基修飾具煞車功能，失靈會導致溶小體異常動態，與癌症遷移有關。",
+    "summarySource": "machine",
+    "url": "https://pansci.asia/archives/382684",
+    "publishedAt": "2026-11-26T08:30:00.000Z",
+    "fetchedAt": "2026-11-30T01:06:16.790Z",
+    "issue": "2026-W48",
+    "topics": [
+      "tools",
+      "higher-ed"
+    ],
+    "region": "TW",
+    "language": "zh-tw"
+  },
+  {
+    "id": "f6047162a11b271d",
+    "sourceId": "arxiv-cs-cy",
+    "title": "Decision and Support Mechanisms under Platform Information Overload: A Generative-Agent Experiment on College Application",
+    "summaryOriginal": "People now make major personal decisions surrounded by far more online information than they can read, yet research says little about why information overload affects some people more than others. We study this question in Chinese college applications, a high-stakes decision made amid heavy online content where each list can be scored objectively once admission cutoffs are released. We simulated…",
+    "titleZhTW": "生成式代理人模擬大學志願填報：資訊過載下的決策與支援機制",
+    "summaryZhTW": "研究以語言模型代理人模擬 90 位中國考生填報志願，發現單獨決策時各社經地位群組錄取率相近，但父母與老師介入後，低社經地位考生因傾向低學費、近家鄉學校，錄取率落差擴大至 23 個百分點。平台資訊流雖同量提供資訊，卻未縮小差距，反增加焦慮；個人化導師建議將差距縮至 3 點，但代價是推高學費與降低志願滿意度；情感支持雖不再降低焦慮，卻助考生回頭利用先前忽略的有用資訊。結果顯示：資訊量增加不改善決策也不減少不平等，個人化資訊雙重達標，卻將不平等轉移至成本端。",
+    "summarySource": "machine",
+    "url": "https://arxiv.org/abs/2611.34709",
+    "publishedAt": "2026-11-26T00:00:00.000Z",
+    "fetchedAt": "2026-11-30T01:06:16.790Z",
+    "issue": "2026-W48",
+    "topics": [
+      "higher-ed",
+      "tools",
+      "research"
+    ],
+    "region": "GLOBAL",
+    "language": "en"
+  },
+  {
+    "id": "bb982447434924c4",
+    "sourceId": "arxiv-cs-cy",
+    "title": "Towards Democratized Academic LLM Hosting: Practical insights from needs, implementations, and governance across Dutch institutions",
+    "summaryOriginal": "Academic LLM hosting is emerging as an operational infrastructure domain with recurring socio-technical patterns, tensions, and governance requirements across institutions. Based on a workshop with academic infrastructure, research-support, education, and policy-adjacent stakeholders, this paper synthesizes current practices and open questions around institutionally governed LLM services for…",
+    "titleZhTW": "荷蘭學術機構合作探索 LLM 自主部署治理模式",
+    "summaryZhTW": "論文整理荷蘭多所學術機構在自主部署大型語言模型時的共同需求與挑戰，涵蓋部署模式、能源效能、治理架構、工具鏈、商業整合及教學研究應用等面向。研究指出機構間亟需協調服務路徑與負責任運作機制，以建立可持續的學術級 LLM 基礎設施。",
+    "summarySource": "machine",
+    "url": "https://arxiv.org/abs/2611.34383",
+    "publishedAt": "2026-11-26T00:00:00.000Z",
+    "fetchedAt": "2026-11-30T01:06:16.790Z",
+    "issue": "2026-W48",
+    "topics": [
+      "higher-ed",
+      "tools",
+      "policy"
+    ],
+    "region": "GLOBAL",
+    "language": "en"
+  },
+  {
+    "id": "353e7f5512215a6d",
+    "sourceId": "edweek",
+    "title": "AI Should Prepare Teachers, Not Replace Them (Opinion)",
+    "summaryOriginal": "The teaching belongs to the teachers, writes an educator.",
+    "titleZhTW": "AI 應協助教師備課而非取代教師",
+    "summaryZhTW": "資深教師兼創業者 Tony Bott 指出，教學核心在於師生關係與即時回應，這些屬於教師不可替代的部分。AI 工具應專注於協助教案規劃、節省行政時間，讓教師將精力投入學生真正需要的人際互動中。學區在評估 AI 產品時，應以「是否能備妥教師」而非「能否代課」為標準。",
+    "summarySource": "machine",
+    "url": "https://www.edweek.org/technology/opinion-ai-should-prepare-teachers-not-replace-them/2026/11",
+    "publishedAt": "2026-11-25T17:00:00.000Z",
+    "fetchedAt": "2026-11-30T01:06:16.790Z",
+    "issue": "2026-W48",
+    "topics": [
+      "teaching",
+      "tools"
+    ],
+    "region": "US",
+    "language": "en"
+  },
+  {
+    "id": "283520686ac3dbf5",
+    "sourceId": "inside-higher-ed",
+    "title": "Students Say They Don’t Use AI in ‘Harmful’ Ways, but Their Peers Do",
+    "summaryOriginal": "Students Say They Don’t Use AI in ‘Harmful’ Ways, but Their Peers Do Emma Whitford Wed, 11/25/2026 - 03:00 AM A new NBER working paper also shows that most U.S. college students wouldn’t trust AI with personal or social decisions, or “anything that genuinely matters.” Byline(s) Emma Whitford",
+    "titleZhTW": "美大學生自稱少用 AI 作弊 卻認定同儕濫用",
+    "summaryZhTW": "全美大學生調查顯示，僅 23% 承認用 AI 寫作文，但 54% 認為同儕會這樣做；摘要閱讀、解題集、直接貼上 AI 答案等「潛在有害用途」皆呈現同樣落差。研究者推測可能是學生不願自承作弊，或高估同儕作弊頻率。相對地，「輔助性用途」如大綱撰寫、概念解釋、練習測驗、程式除錯等，自用與認定同儕用的比例較接近。超過半數受訪者不信任 AI 處理個人、醫療等重大決策，56% 擔心 AI 減少就業機會，但 55% 認為掌握 AI 技能對職涯關鍵。",
+    "summarySource": "machine",
+    "url": "https://www.insidehighered.com/news/students/academics/2026/11/25/students-say-they-dont-use-ai-harmful-ways-peers-do",
+    "publishedAt": "2026-11-25T08:00:00.000Z",
+    "fetchedAt": "2026-11-30T01:06:16.790Z",
+    "issue": "2026-W48",
+    "topics": [
+      "higher-ed",
+      "tools",
+      "integrity"
+    ],
+    "region": "US",
+    "language": "en"
+  },
+  {
+    "id": "b91cf9603b008705",
+    "sourceId": "edsurge",
+    "title": "What Happens When AI Outruns Title I Schools?",
+    "summaryOriginal": "As AI advances in curriculum and instruction, this educator questions whether the race to implementation is leaving Title I schools behind.",
+    "titleZhTW": "AI 發展速度超越 Title I 學校，弱勢生恐陷雙重數位鴻溝",
+    "summaryZhTW": "芝加哥地區 Title I 高中教師指出，AI 工具與訓練資源嚴重不足，導致低收入、少數族裔學生無法平等受惠於生成式 AI。學校雖成立 AI 小組並訂定七步驟行動計畫，但缺乏經費採購付費帳號、高速網路與裝置，教師也因無額外培訓而感到疲憊。作者呼籲優先投入專業發展、爭取學生平等使用進階 AI 工具，並以公平視角檢視產品設計，避免 AI 加劇既有成就差距。",
+    "summarySource": "machine",
+    "url": "https://www.edsurge.com/news/what-happens-when-ai-outruns-title-i-schools",
+    "publishedAt": "2026-11-25T00:00:00.000Z",
+    "fetchedAt": "2026-11-30T01:06:16.790Z",
+    "issue": "2026-W48",
+    "topics": [
+      "k12",
+      "policy",
+      "teaching"
+    ],
+    "region": "US",
+    "language": "en"
+  },
+  {
+    "id": "ea1d6d377b5570cc",
+    "sourceId": "arxiv-cs-hc",
+    "title": "Found in Translation: Five Entry Points to Translate AI Literacy Frameworks in the Design of Educational Materials",
+    "summaryOriginal": "While there is a plethora of AI literacy and informatics frameworks, in practice it is difficult for designers of educational materials and educators to decide where to start and how to use these in learning activities. At the same time, recent reviews show that despite the fact that most frameworks emphasize the socio-technical nature of AI, in practice interventions tend to center on preparing…",
+    "titleZhTW": "AI 素養框架落地教材設計：五大切入點助教師與家長共同參與",
+    "summaryZhTW": "研究團隊透過參與式設計，邀請教師教育者、課程設計師、媒體製作人與研究者共同開發出五大 AI 素養切入點，將抽象框架轉化為可操作的共同語言。這些切入點已實際應用於國小學習活動、教具與家庭媒體內容設計，幫助多元利害關係人協作創作適合兒童、教師與家長的入門教材。",
+    "summarySource": "machine",
+    "url": "https://arxiv.org/abs/2611.32377",
+    "publishedAt": "2026-11-25T00:00:00.000Z",
+    "fetchedAt": "2026-11-30T01:06:16.790Z",
+    "issue": "2026-W48",
+    "topics": [
+      "teaching",
+      "tools",
+      "research"
+    ],
+    "region": "GLOBAL",
+    "language": "en"
+  },
+  {
+    "id": "7c517cb8f1e23aae",
+    "sourceId": "arxiv-cs-hc",
+    "title": "Protective-Design Pre-Emption in Child-Facing Generative AI",
+    "summaryOriginal": "Generative AI is adopted rapidly by children, yet unrestricted general-audience models dominate their usage. This paper presents the open problem of \\emph{protective-design pre-emption}: Delayed market introduction, low access thresholds, utility gaps, habituation, and peer adoption foster unrestricted AI model lock-in, leading children to bypass child-centric platforms. With first signs of lower…",
+    "titleZhTW": "生成式 AI 兒童保護設計面臨「先發制人」困境",
+    "summaryZhTW": "研究指出兒童廣泛使用無限制的通用生成式 AI 模型，導致專為兒童設計的平台採用率偏低。這種鎖定效應可能加深兒童對 AI 的準社會依賴、技能退化與誤資訊風險。作者呼籲跨領域研究量化此現象，並開發干預措施，確保兒童導向 AI 能被主動採用而非僅存於可用狀態。",
+    "summarySource": "machine",
+    "url": "https://arxiv.org/abs/2611.32352",
+    "publishedAt": "2026-11-25T00:00:00.000Z",
+    "fetchedAt": "2026-11-30T01:06:16.790Z",
+    "issue": "2026-W48",
+    "topics": [
+      "k12",
+      "tools",
+      "policy"
+    ],
+    "region": "GLOBAL",
+    "language": "en"
+  },
+  {
+    "id": "be2b8598f7022be5",
+    "sourceId": "edsurge",
+    "title": "How One Teacher Prep Program Made Its Technology Use Visible",
+    "summaryOriginal": "A faculty survey turned into a program-wide conversation — and a plan to align with the ISTE Standards.",
+    "titleZhTW": "教師養成課程如何讓科技應用「可視化」：Marymount 大學的行動研究實踐",
+    "summaryZhTW": "Marymount 大學教育學院透過 ISTE 與 General Motors 支持的創新計畫，發現雖然個別教師都在使用科技，但缺乏全課程層面的連貫圖像。教師團隊共同設計問卷、對齊 ISTE 標準，將科技整合寫入課程目標與評量，建立系統性對齊機制。此舉不僅回應 CAEP 認證需求，也促使跨領域合作，讓 AI 素養等關鍵能力成為學生必修而非偶然體驗。",
+    "summarySource": "machine",
+    "url": "https://www.edsurge.com/news/how-one-teacher-prep-program-made-its-technology-use-visible",
+    "publishedAt": "2026-11-24T00:00:00.000Z",
+    "fetchedAt": "2026-11-30T01:06:16.790Z",
+    "issue": "2026-W48",
+    "topics": [
+      "higher-ed",
+      "teaching",
+      "tools"
+    ],
+    "region": "US",
+    "language": "en"
+  },
+  {
     "id": "784b8a009e3e5877",
     "sourceId": "edweek",
     "title": "Hopeful Principals Lobby Congress for More School Funding, AI Limits",
