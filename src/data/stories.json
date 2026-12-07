@@ -1,5 +1,356 @@
 [
   {
+    "id": "cea1cd7c379cbc02",
+    "sourceId": "ai4k12",
+    "title": "LLMs Unplugged",
+    "summaryOriginal": "LLMs Unplugged teaches how large language models work without computers or code. You count word patterns in a text, record them as tally marks on grid paper or piles of paper cutouts, then roll dice to generate new text from those patterns. Once you've built a language model by hand, you can see that tools like Claude and ChatGPT run on the same loop at a much larger scale.",
+    "titleZhTW": "「LLMs Unplugged」免電腦教學套件 讓 K-8 學生動手體驗大型語言模型運作",
+    "summaryZhTW": "澳洲國立大學網絡學院推出「LLMs Unplugged」教學資源，設計給 K-8 年級學生在無電腦、無程式碼環境下理解大型語言模型運作原理。學生透過統計文本詞彙模式、記錄計數符號並擲骰子生成新文本，親手建構微型語言模型，進而理解 Claude、ChatGPT 等工具其實是在更大規模上執行相同迴圈。",
+    "summarySource": "machine",
+    "url": "https://ai4k12.org/llms-unplugged",
+    "publishedAt": "2026-12-04T21:14:53.000Z",
+    "fetchedAt": "2026-12-07T01:06:15.694Z",
+    "issue": "2026-W49",
+    "topics": [
+      "research"
+    ],
+    "region": "US",
+    "language": "en"
+  },
+  {
+    "id": "77a9cd76a551ea8a",
+    "sourceId": "ai4k12",
+    "title": "AI Quests",
+    "summaryOriginal": "AI Quests is a game-based learning experience designed to teach middle school students (ages 11-14) about AI. Through a series of interactive, code-free quests, students will learn what it takes to responsibly build AI applications that address real-world societal challenges. The quests are inspired by actual AI projects led by Google Research.",
+    "titleZhTW": "Google 推出「AI Quests」免程式遊戲 教導國中生負責任開發 AI",
+    "summaryZhTW": "Google Research 發布免程式碼的互動式遊戲「AI Quests」，針對 11 至 14 歲學生設計四個任務，內容取材自 Google 真實研究專案。學生可在無程式基礎下體驗如何負責任地建構 AI 應用，解決真實社會議題。此教材提供國中階段易上手的 AI 素養切入點，幫助學生理解 AI 開發流程與社會責任。",
+    "summarySource": "machine",
+    "url": "https://ai4k12.org/ai-quests",
+    "publishedAt": "2026-12-04T20:50:05.000Z",
+    "fetchedAt": "2026-12-07T01:06:15.694Z",
+    "issue": "2026-W49",
+    "topics": [
+      "k12",
+      "research"
+    ],
+    "region": "US",
+    "language": "en"
+  },
+  {
+    "id": "2a0c20ad9c44eb4b",
+    "sourceId": "inside-higher-ed",
+    "title": "Universities Urged to Upgrade Cybersecurity in Face of AI Threat",
+    "summaryOriginal": "Universities Urged to Upgrade Cybersecurity in Face of AI Threat sara.custer@in… Fri, 12/04/2026 - 03:00 AM Education and research institutions seen as among the most vulnerable as advances in quantum computing render traditional defenses ineffective. Byline(s) Georgia Luckhurst for Times Higher Education",
+    "titleZhTW": "大學被敦促升級網安防禦 因應 AI 與量子電腦解密威脅",
+    "summaryZhTW": "專家警告，量子電腦結合 AI 可能輕易破解傳統加密，危及大學師生資料。英國國家網路安全中心建議高教機構在 2028 年前盤點關鍵軟體、2031 年前完成遷移至後量子密碼學。近期諾丁漢大學與 Turnitin 相繼遭駭，凸顯教育部門為駭客首要目標，專家呼籲校方立即規劃防禦升級，不可再視為遙遠議題。",
+    "summarySource": "machine",
+    "url": "https://www.insidehighered.com/news/tech-innovation/artificial-intelligence/2026/12/04/universities-urged-upgrade-cybersecurity",
+    "publishedAt": "2026-12-04T08:00:00.000Z",
+    "fetchedAt": "2026-12-07T01:06:15.694Z",
+    "issue": "2026-W49",
+    "topics": [
+      "higher-ed",
+      "tools"
+    ],
+    "region": "US",
+    "language": "en"
+  },
+  {
+    "id": "9f21c51081eb7603",
+    "sourceId": "arxiv-cs-cy",
+    "title": "Visual-Intuition Machine Learning Pedagogy and Digital Architectural Agency: A Multi-Cohort Study with Longitudinal Institutional Records",
+    "summaryOriginal": "Non-computer-science engineering students often enter machine learning education with strong professional knowledge but limited programming and mathematics experience. This study examines a course in which instruction shifted progressively toward an architecture-first, visual-intuition approach, and asks what can and cannot be said about that period based on the available evidence. A multi-cohort…",
+    "titleZhTW": "視覺直覺教學法助非資工系工程生學習機器學習",
+    "summaryZhTW": "丹麥研究發現，採「架構優先、視覺直覺」教學的機器學習課程，讓非資工背景工程生的學業表現維持高水準且無顯著差異。畢業生多記住演算法運作機制而非程式語法，並對評估 AI 應用更有信心。研究提出「數位架構能動性」框架，指出此教學法在個人層面最有效，但集體層面效果不明，且因考試形式與工具變動，結論僅為情境相關關聯。",
+    "summarySource": "machine",
+    "url": "https://arxiv.org/abs/2612.04653",
+    "publishedAt": "2026-12-04T00:00:00.000Z",
+    "fetchedAt": "2026-12-07T01:06:15.694Z",
+    "issue": "2026-W49",
+    "topics": [
+      "higher-ed",
+      "teaching",
+      "research"
+    ],
+    "region": "GLOBAL",
+    "language": "en"
+  },
+  {
+    "id": "e815ce1cd3405335",
+    "sourceId": "arxiv-cs-hc",
+    "title": "Invisible Repair Work in Live Lectures: Where AI Can Augment the Lecturer-Student Loop",
+    "summaryOriginal": "Educational AI specifies teaching as tutoring and explanation that can be scaled out of the live hour. The repair that holds a live lecture together leaves little public trace. Sensing and teacher-facing tools can already collect traces and raise what the instructor sees; that seeing still has to become a teaching move that keeps both sides in the same field. In seven matched lecturer-student…",
+    "titleZhTW": "即時教學中的隱形修補工作：AI 如何介入師生互動迴路",
+    "summaryZhTW": "研究觀察七組藝術設計課程的師生互動，發現當學生回饋訊號減少時，教師會收緊教學節奏，反而阻礙學生提問，迫使學生透過同儕、外部資源或筆記自行修補理解。研究提出 AI 應介入三個關鍵斷點：呈現學生回饋線索、回饋修補內容、支援多模態連貫性，並建議 AI 分擔投影片講解讓教師專注現場，課後再將私人修補轉化為下堂課素材，使修補工作持續留在師生迴路中。",
+    "summarySource": "machine",
+    "url": "https://arxiv.org/abs/2612.05573",
+    "publishedAt": "2026-12-04T00:00:00.000Z",
+    "fetchedAt": "2026-12-07T01:06:15.694Z",
+    "issue": "2026-W49",
+    "topics": [
+      "teaching",
+      "tools",
+      "research"
+    ],
+    "region": "GLOBAL",
+    "language": "en"
+  },
+  {
+    "id": "928e51692471bdab",
+    "sourceId": "arxiv-cs-hc",
+    "title": "Testing a Safety-Critical Matching Component of an LLM-Based Simulated Patient: Blind Test Sets, Overfitted Cut-offs and a Cascade",
+    "summaryOriginal": "Components that decide what an LLM application may say are ordinary software and need tests, but their correct behaviour is defined by meaning, so no specification lists their inputs. We report a case study of testing one such component: the matcher in Rapport, a spoken simulated psychiatric patient, which decides which of the patient's memories a student's question is about. If it misses a…",
+    "titleZhTW": "LLM 模擬病人關鍵字匹配測試：盲測集揭示風險題遺漏與過擬合問題",
+    "summaryZhTW": "研究針對精神科模擬病人系統中的匹配組件進行案例研究，發現 8 個錯誤中有 4 個為匹配故障，且全屬嚴重等級。透過編寫 512 筆盲測醫師提問測試，關鍵字標籤僅偵測 35.1% 風險提問，混合模型達 72.7% 但誤判率 15.2%，而 40 億參數零樣本模型召回率達 94.8% 且誤判僅 4.8%。研究指出切分閾值而非編碼器選擇為主要瓶頸，並公開所有測試集與可驗證追蹤資料。",
+    "summarySource": "machine",
+    "url": "https://arxiv.org/abs/2612.05991",
+    "publishedAt": "2026-12-04T00:00:00.000Z",
+    "fetchedAt": "2026-12-07T01:06:15.694Z",
+    "issue": "2026-W49",
+    "topics": [
+      "higher-ed",
+      "tools",
+      "research"
+    ],
+    "region": "GLOBAL",
+    "language": "en"
+  },
+  {
+    "id": "f2b8b7bffb78e0fb",
+    "sourceId": "edweek",
+    "title": "Trump Administration Scraps Biden-Era Guidance on AI Bias in Schools",
+    "summaryOriginal": "The guidance addressed potentially problematic use of AI in instruction.",
+    "titleZhTW": "川普政府撤銷拜登時期 AI 偏見校園指引，民權辦公室職能將移交司法部",
+    "summaryZhTW": "美國教育部宣布撤銷超過百份指引文件，其中包含 2024 年發布關於 AI 可能對性別、種族、收入與身障學生產生偏見的校園民權指引。川普政府認為該指引情節過於推測、缺乏實際投案依據，且用語旨在嚇阻學校使用 AI。專家與民權團體反駁，指出評分演算法、翻譯工具等偏見風險已有研究實證，撤銷指引恐讓學校忽略合規風險，加上民權辦公室人力大幅縮減並將職能移交司法部，未來執法能力存疑。",
+    "summarySource": "machine",
+    "url": "https://www.edweek.org/technology/trump-administration-scraps-biden-era-guidance-on-ai-bias-in-schools/2026/12",
+    "publishedAt": "2026-12-03T23:57:20.000Z",
+    "fetchedAt": "2026-12-07T01:06:15.694Z",
+    "issue": "2026-W49",
+    "topics": [
+      "policy",
+      "k12",
+      "higher-ed"
+    ],
+    "region": "US",
+    "language": "en"
+  },
+  {
+    "id": "834d80f435a8ac9e",
+    "sourceId": "ai4k12",
+    "title": "These Robots Are Taking Jobs",
+    "summaryOriginal": "The future of humanoid robots in the workplace. Actuators, sensors, reasoning engines, training, and applications.",
+    "titleZhTW": "AI4K12 倡議探討機器人取代工作議題",
+    "summaryZhTW": "原文僅包含 AI4K12 倡議的版權聲明、授權條款與隱私政策，並說明該網站基於美國國家科學基金會補助建置，內容觀點為作者個人見解。原文未提供關於機器人取代工作的具體內容或教育現場影響。",
+    "summarySource": "machine",
+    "url": "https://ai4k12.org/these-robots-are-taking-jobs",
+    "publishedAt": "2026-12-03T19:28:45.000Z",
+    "fetchedAt": "2026-12-07T01:06:15.694Z",
+    "issue": "2026-W49",
+    "topics": [
+      "teaching",
+      "workforce"
+    ],
+    "region": "US",
+    "language": "en"
+  },
+  {
+    "id": "674cade84e189965",
+    "sourceId": "gov-uk-dfe-ai",
+    "title": "Guidance: Early years safeguarding: digital device, AI and data protection",
+    "summaryOriginal": "How early years providers can manage safeguarding risks from digital devices and AI, and handling personal data.",
+    "titleZhTW": "英格蘭發布幼兒照顧數位裝置與 AI 保護指引",
+    "summaryZhTW": "英國教育部針對英格蘭 0 至 5 歲幼兒照顧機構發布指引，涵蓋個人與機構裝置管理、兒童影像拍攝分享、網路安全、人工智慧應用及資料保護責任。指引協助保護專責人員與教育者依風險比例決策，確保幼兒在數位環境下的安全。",
+    "summarySource": "machine",
+    "url": "https://www.gov.uk/government/publications/early-years-safeguarding-digital-device-ai-and-data-protection",
+    "publishedAt": "2026-12-03T09:30:08.000Z",
+    "fetchedAt": "2026-12-07T01:06:15.694Z",
+    "issue": "2026-W49",
+    "topics": [
+      "policy",
+      "k12"
+    ],
+    "region": "UK",
+    "language": "en"
+  },
+  {
+    "id": "59918df52cf69806",
+    "sourceId": "edsurge",
+    "title": "Teaching in the Age of AI: Use It, Explain It, and Prepare Students for a World Transformed by It",
+    "summaryOriginal": "K-12 AI approaches should be multifaceted and, most importantly, include preparing students for a world transformed by AI.",
+    "titleZhTW": "麥格羅希爾：學校應善用 AI 個別化、教導 AI 素養、培養可轉移技能",
+    "summaryZhTW": "麥格羅希爾提出學校面對 AI 的三大機會：一、以 Teacher Assistant、ALEKS 等工具減輕行政負擔並保留學生的建設性掙扎；二、透過 K-12 課程 Level Up 螺旋式建構 AI 素養，涵蓋倫理、偏見與四大領域；三、著重分析思考、韌性、創造力與協作等可轉移技能，強調技術須以學習科學為本並嚴守隱私。",
+    "summarySource": "machine",
+    "url": "https://www.edsurge.com/news/teaching-in-the-age-of-ai-use-it-explain-it-and-prepare-students-for-a-world-transformed-by-it",
+    "publishedAt": "2026-12-03T00:00:00.000Z",
+    "fetchedAt": "2026-12-07T01:06:15.694Z",
+    "issue": "2026-W49",
+    "topics": [
+      "k12",
+      "teaching",
+      "tools"
+    ],
+    "region": "US",
+    "language": "en"
+  },
+  {
+    "id": "3c62197aae59fd95",
+    "sourceId": "arxiv-cs-cy",
+    "title": "From European AI Policy to Educational Practice: Challenges and Priorities for Generative AI in Greek Higher Education",
+    "summaryOriginal": "The rise of generative artificial intelligence (GenAI) is transforming higher education, raising questions about pedagogical readiness, institutional governance, and translating AI policies into practice. This study examines self-reported AI literacy, pedagogical readiness, policy awareness, and changes in teaching and assessment among staff at Greek universities, emphasizing critical AI literacy…",
+    "titleZhTW": "歐洲 AI 政策落地希臘高教：教師批判素養與實務脫節",
+    "summaryZhTW": "希臘大學教師調查顯示，88% 受訪者自認能批判評估 AI 輸出，但僅 36% 覺得能指導學生負責任使用。多數教師調整教學評量主要為維護學術誠信，而非培養學生批判性 AI 素養。研究指出政策意識低落、工具獲取不平等、工作量大與資源不足等阻礙，建議採雙向機制：政策導向實務、一線經驗回饋政策，並提供明確指引、教師培訓、評量重設計與組織支持。",
+    "summarySource": "machine",
+    "url": "https://arxiv.org/abs/2612.03453",
+    "publishedAt": "2026-12-03T00:00:00.000Z",
+    "fetchedAt": "2026-12-07T01:06:15.694Z",
+    "issue": "2026-W49",
+    "topics": [
+      "policy",
+      "higher-ed",
+      "tools"
+    ],
+    "region": "GLOBAL",
+    "language": "en"
+  },
+  {
+    "id": "9cbd414f4c19cd1f",
+    "sourceId": "edweek",
+    "title": "Google Faces Lawsuit From Parents Over AI in Schools",
+    "summaryOriginal": "Parents from eight states are seeking an order to “eliminate” Google's Gemini AI technology from its education products.",
+    "titleZhTW": "Google 遭家長集體訴訟 要求從教育產品移除 Gemini AI",
+    "summaryZhTW": "八州家長向德州聯邦法院提起集體訴訟，指控 Google 強行將 Gemini AI 嵌入教育產品，損害學生福祉並壟斷教育科技市場，要求法院下令移除該技術而非尋求賠償。紐約與洛杉磯兩大學區已宣布暫停學生使用生成式 AI，洛杉磯統一學區更停用校方裝置上的 AI 摘要與 AI 模式，並表示不排除改用其他搜尋供應商。多位國會議員並要求司法部與聯邦貿易委員會調查 Google 是否利用搜尋霸主地位脅迫學校接受 AI 功能。",
+    "summarySource": "machine",
+    "url": "https://www.edweek.org/policy-politics/google-faces-lawsuit-from-parents-over-ai-in-schools/2026/12",
+    "publishedAt": "2026-12-02T20:48:43.000Z",
+    "fetchedAt": "2026-12-07T01:06:15.694Z",
+    "issue": "2026-W49",
+    "topics": [
+      "tools",
+      "policy",
+      "k12"
+    ],
+    "region": "US",
+    "language": "en"
+  },
+  {
+    "id": "98f30098b5f83342",
+    "sourceId": "microsoft-education",
+    "title": "Expanding the impact of AI in K12 education",
+    "summaryOriginal": "Explore four ways AI in K-12 education can support student learning, reduce educator workloads, improve school operations, and strengthen data security. The post Expanding the impact of AI in K12 education appeared first on Microsoft Education Blog.",
+    "titleZhTW": "微軟分享 K-12 教育導入 AI 四大實踐模式",
+    "summaryZhTW": "文章以澳洲 Cathedral College 教師自建 AI 寫作教練為例，展示如何以提問、提示取代直接生成答案，讓學生持續思考並減少教師助理負擔。另列舉 Fulton County Schools 讓學生自主除錯程式、Broward County 以 AI 摘要董事會資料輔助決策、Coquitlam 學區以 Purview 統一資料治理等案例。微軟強調導入需從單一明確需求出發，結合既有資料與流程，並在規劃初期即內建隱私、存取控制與人工審核機制，再依證據逐步擴展。",
+    "summarySource": "machine",
+    "url": "https://www.microsoft.com/en-us/education/blog/2026/12/expanding-the-impact-of-ai-in-k12-education",
+    "publishedAt": "2026-12-02T17:00:00.000Z",
+    "fetchedAt": "2026-12-07T01:06:15.694Z",
+    "issue": "2026-W49",
+    "topics": [
+      "k12"
+    ],
+    "region": "GLOBAL",
+    "language": "en"
+  },
+  {
+    "id": "daba922a5d2db060",
+    "sourceId": "edsurge",
+    "title": "Why a Teacher in the Loop Isn’t Optional in the Classroom",
+    "summaryOriginal": "Guests on the latest “This Week with EdSurge” podcast say teachers need to be present to catch what artificial intelligence misses.",
+    "titleZhTW": "教師不可或缺：AI 生成教材仍需人工把關修正",
+    "summaryZhTW": "研究發現中學數學教師使用 ChatGPT 設計客製化文字題時，AI 常忽略學生真實興趣（如誤推 Minecraft 教圓形），教師必須介入修正細節才能引起共鳴。高中英語教師實踐證實，AI 可作為腦力激盪夥伴協助擬定論點，但無法取代師生關係建立；且老舊設備限制了多工具並用，教師仍是課堂核心。",
+    "summarySource": "machine",
+    "url": "https://www.edsurge.com/news/why-a-teacher-in-the-loop-isnt-optional-in-the-classroom",
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "fetchedAt": "2026-12-07T01:06:15.694Z",
+    "issue": "2026-W49",
+    "topics": [
+      "k12",
+      "teaching",
+      "tools"
+    ],
+    "region": "US",
+    "language": "en"
+  },
+  {
+    "id": "09c7a1b658d184db",
+    "sourceId": "edsurge",
+    "title": "Beyond the Game: How Two Early Childhood Teachers Made Classroom Tech Creative",
+    "summaryOriginal": "Two early childhood teachers in ISTE’s innovation cohort traded passive apps for active projects — and found their own confidence growing along the way.",
+    "titleZhTW": "幼教師透過行動研究 讓科技成為學生創作與思考工具",
+    "summaryZhTW": "ISTE 與 General Motors 合作推動教師創新專案，兩位幼教師分享如何將科技從被動練習轉為學生主動創作。德州三年級教師 Shena 設計跳躍計數歌曲專案，結合 AI 生成音樂與 Canva 視覺化，引導學生驗證 AI 答案並體驗創作過程；路易斯安那一年級教師 Shannon 則運用 Blue-Bot 機器人進行地圖導航、以卡紙製作 3D 物件並用 Book Creator 記錄，強調合作解難與工程思維。兩位教師皆指出：同儕群組給予即時回饋與心理支持，讓他們敢於嘗試新工具，並發現科技真正價值在於幫助學生表達思考、培養自主性，而非單純完成任務。",
+    "summarySource": "machine",
+    "url": "https://www.edsurge.com/news/beyond-the-game-how-two-early-childhood-teachers-made-classroom-tech-creative",
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "fetchedAt": "2026-12-07T01:06:15.694Z",
+    "issue": "2026-W49",
+    "topics": [
+      "k12",
+      "teaching",
+      "tools"
+    ],
+    "region": "US",
+    "language": "en"
+  },
+  {
+    "id": "46535bbca64a8b57",
+    "sourceId": "edsurge",
+    "title": "Schools and Edtech Providers Must Work Together to Assess and Improve Student Learning",
+    "summaryOriginal": "Attending an edtech forum filled with diverse perspectives inspired the author to build more meaningful edtech partnerships with providers, educators ...",
+    "titleZhTW": "美教育部論壇共識：學校與EdTech業者須合作評估學習成效",
+    "summaryZhTW": "美國教育部舉辦論壇，教育工作者與業者互寫公開信，明確雙方需求：學校要求業者證明工具成效、支援教師、設計無障礙功能並保護數據；業者則希望學校提供明確學習目標、支援實施與誠實回饋。作者以小學校長身分分享，強調合作必須從學生學習需求出發，結合教師專業與業者產品專長，透過課堂證據檢視工具效益，並讓家長理解數位資源的教學目的。",
+    "summarySource": "machine",
+    "url": "https://www.edsurge.com/news/beyond-adoption-what-schools-and-edtech-partners-owe-students-and-parents",
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "fetchedAt": "2026-12-07T01:06:15.694Z",
+    "issue": "2026-W49",
+    "topics": [
+      "k12",
+      "tools",
+      "policy"
+    ],
+    "region": "US",
+    "language": "en"
+  },
+  {
+    "id": "542355c4bba5865f",
+    "sourceId": "edsurge",
+    "title": "Microsoft Pledges to Bake Safety Into Its AI for Schools. Some Observers Want More.",
+    "summaryOriginal": "The tech giant’s safety and privacy commitments come amid nationwide efforts to ban AI in schools.",
+    "titleZhTW": "微軟承諾在校園 AI 合約納入安全隱私標準，家長團體批評未觸及核心疑慮",
+    "summaryZhTW": "微軟與美國教師聯盟（AFT）合作，推出具法律約束力的 10 項安全隱私原則，禁止以師生資料訓練模型、禁用易生情感依附的聊天機器人，並要求 72 小時內通報資安事件。紐約市與洛杉磯學區已先後宣布限制或暫停學生端 AI 工具，家長代表 Kelly Clancy 指出新標準僅解決隱私問題，未回應 AI 是否真能提升學習成效的根本質疑；倡議組織 Fairplay 亦強調仍需聯邦立法建立全行業可執行規範。",
+    "summarySource": "machine",
+    "url": "https://www.edsurge.com/news/microsoft-pledges-to-bake-safety-into-its-ai-for-schools-some-observers-want-more",
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "fetchedAt": "2026-12-07T01:06:15.694Z",
+    "issue": "2026-W49",
+    "topics": [
+      "k12",
+      "policy",
+      "tools"
+    ],
+    "region": "US",
+    "language": "en"
+  },
+  {
+    "id": "ba81fb998e15d672",
+    "sourceId": "ai4k12",
+    "title": "Where the Internet Goes to Sleep",
+    "summaryOriginal": "Where the Internet Goes to Sleep is a beautifully illustrated children’s book that helps young readers understand the invisible infrastructure behind digital life. Perfect for ages 5–9, this story offers a gentle starting point for conversations about AI, data centers, digital safety and the modern world.",
+    "titleZhTW": "新童書《Where the Internet Goes to Sleep》以繪本方式解釋雲端運算與資料中心",
+    "summaryZhTW": "這本面向 5 至 9 歲兒童的 STEM 繪本，透過插圖與故事介紹資料中心、伺服器與雲端儲存等隱形基礎建設，幫助孩童理解網路依賴實體場所與人力運作。書中也提供切入點，讓家長與教師能自然引導數位安全、AI 與資料等議題，培養幼兒的系統思維與科技好奇心。",
+    "summarySource": "machine",
+    "url": "https://ai4k12.org/where-the-internet-goes-to-sleep",
+    "publishedAt": "2026-12-01T20:29:03.000Z",
+    "fetchedAt": "2026-12-07T01:06:15.694Z",
+    "issue": "2026-W49",
+    "topics": [
+      "k12",
+      "teaching"
+    ],
+    "region": "US",
+    "language": "en"
+  },
+  {
     "id": "c78a052c6756012c",
     "sourceId": "gov-uk-dfe-ai",
     "title": "New curriculum makes school unmissable and builds vital skills",
