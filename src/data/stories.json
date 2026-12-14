@@ -1,5 +1,317 @@
 [
   {
+    "id": "ca41454c24261453",
+    "sourceId": "edweek",
+    "title": "More High Schools Offer AI and Computer Science Courses, But Few Students Enroll",
+    "summaryOriginal": "The challenge of teaching about AI is bumping up against concerns about the overuse of technology.",
+    "titleZhTW": "美高中 AI 與電腦科學課程普及率增 學生選修率仍偏低",
+    "summaryZhTW": "CodeAI 2026 年報告顯示，美國 65% 高中提供電腦科學或 AI 課程，較前兩年增 5 個百分點，但僅 7% 學生實際選修，遠低於理想的 25%。阿肯色、馬里蘭、南卡羅來納三州校校開課，且阿肯色與南卡羅來納選修率已超過 25%，歸因於列為畢業門檻與投入師資培訓。性別差距持續，女生佔 34.4%。專家指出教師專業發展不足為最大瓶頸，呼籲各州加速政策落實，培養學生「數位流暢力」，以因應 AI 時代職場需求與風險。",
+    "summarySource": "machine",
+    "url": "https://www.edweek.org/technology/more-high-schools-offer-ai-and-computer-science-courses-but-few-students-enroll/2026/12",
+    "publishedAt": "2026-12-11T20:42:40.000Z",
+    "fetchedAt": "2026-12-14T01:14:47.069Z",
+    "issue": "2026-W50",
+    "topics": [
+      "higher-ed",
+      "k12",
+      "workforce"
+    ],
+    "region": "US",
+    "language": "en"
+  },
+  {
+    "id": "3739fa8fd4e30a67",
+    "sourceId": "edweek",
+    "title": "Google AI Policy Has 'Eroded Trust' With K-12 Schools, More Than 50 Education Groups Argue",
+    "summaryOriginal": "The organization asked the tech giant to take steps to decouple its search and AI tools.",
+    "titleZhTW": "超過 50 個教育團體聯名致函 Google，指 AI 政策損害 K-12 學校信任",
+    "summaryZhTW": "國際教育轉型學會等 50 多個教育組織指控 Google 強迫學區若要使用搜尋引擎，就必須同時啟用 Gemini 等 AI 功能，剝奪學校自主決定是否引入 AI 的權利。信中指出此舉違背教育現場需求，已嚴重侵蝕雙方信任，並呼籲 Google 舉辦聽證會、暫停變更 Workspace for Education 直到充分了解師生家長需求。",
+    "summarySource": "machine",
+    "url": "https://www.edweek.org/technology/google-ai-policy-has-eroded-trust-with-k-12-schools-more-than-50-education-groups-argue/2026/12",
+    "publishedAt": "2026-12-11T00:18:49.000Z",
+    "fetchedAt": "2026-12-14T01:14:47.069Z",
+    "issue": "2026-W50",
+    "topics": [
+      "policy",
+      "k12",
+      "tools"
+    ],
+    "region": "US",
+    "language": "en"
+  },
+  {
+    "id": "fb05e9fcf198c3be",
+    "sourceId": "edsurge",
+    "title": "AI Can Explain the Framework. What Can Your PD Provider Add?",
+    "summaryOriginal": "Artificial intelligence should raise the bar for professional development, not replace it.",
+    "titleZhTW": "AI 能解釋教學框架，真人專業發展還能提供什麼？",
+    "summaryZhTW": "文章指出 AI 已能解釋教學框架並提出應用建議，但真人專業發展（PD）的價值在於「實戰判斷力」——資深教師能分享嘗試後的真實狀況、哪些技巧在特定情境失效，以及如何解讀課堂現象。作者以程式教學配對合作經驗為例，說明同儕教師關於變數命名易拼寫、先獨立嘗試再分組等具體建議，比通用框架更能解決實際問題。建議學校選擇 PD 講師時，重視其教授同類學生的實戰經驗，並善用 AI 於課前預習與課後跟進，讓真人對話聚焦於經驗交流與情境判斷。",
+    "summarySource": "machine",
+    "url": "https://www.edsurge.com/news/ai-can-explain-the-framework-what-can-your-pd-provider-add",
+    "publishedAt": "2026-12-11T00:00:00.000Z",
+    "fetchedAt": "2026-12-14T01:14:47.069Z",
+    "issue": "2026-W50",
+    "topics": [
+      "teaching",
+      "tools"
+    ],
+    "region": "US",
+    "language": "en"
+  },
+  {
+    "id": "75d4cfd9f67df364",
+    "sourceId": "arxiv-cs-cy",
+    "title": "Post-quantum cryptography readiness in higher education: Institutional governance, barriers and external prompts",
+    "summaryOriginal": "Post-quantum cryptography (PQC) migration is usually framed as a technical problem, but for organizations outside direct government mandates it is largely a governance problem. Universities hold student, health and research data that stay sensitive for decades, yet U.S. federal PQC mandates do not name them. We interviewed 13 IT and cybersecurity leaders at U.S. colleges and universities in…",
+    "titleZhTW": "高等教育機構面臨後量子密碼遷移治理挑戰",
+    "summaryZhTW": "研究訪問 13 位美國大學 IT 與資安主管，發現校園因分散治理、舊系統與物聯網設備而難以掌握加密資產。約半數受訪者尚無遷移計畫，僅一位訂定具體目標。經費、知識與人力為主要阻礙，進度多仰賴聯邦授令、專款補助與廠商支援。",
+    "summarySource": "machine",
+    "url": "https://arxiv.org/abs/2612.16781",
+    "publishedAt": "2026-12-11T00:00:00.000Z",
+    "fetchedAt": "2026-12-14T01:14:47.069Z",
+    "issue": "2026-W50",
+    "topics": [
+      "higher-ed",
+      "policy"
+    ],
+    "region": "GLOBAL",
+    "language": "en"
+  },
+  {
+    "id": "f40013307745baba",
+    "sourceId": "arxiv-cs-cy",
+    "title": "Modeling the Dynamic Interplay of Students' Empathic Responses and Problem Solving During Interaction with a Role-Playing AI Agent",
+    "summaryOriginal": "As AI agents become increasingly involved in problem solving, it is important to understand how students coordinate cognitive and social processes when working with them. This study examined how students' empathic responses and problem-solving behaviors co-occurred over time while they collaborated with a role-playing agent that represented a human stakeholder, i.e., a virtual teacher whose…",
+    "titleZhTW": "研究揭示學生與角色扮演 AI 互動中同理心與解難的動態關係",
+    "summaryZhTW": "研究分析 51 位大學生與扮演失敗教師的 AI 代理進行 30 分鐘諮詢的過程，發現同理心回應與解難行為會共同演變出四種潛在狀態，並形成四類不同的互動軌跡。結果顯示學生在社交與認知歷程上呈現從探究走向建構解方的大致趨勢，但探究持續時間與狀態切換頻率因人而異。此過程導向的學習分析方法，有助於教育現場理解學生在與 AI 協作時如何協調認知與社會歷程。",
+    "summarySource": "machine",
+    "url": "https://arxiv.org/abs/2612.16227",
+    "publishedAt": "2026-12-11T00:00:00.000Z",
+    "fetchedAt": "2026-12-14T01:14:47.069Z",
+    "issue": "2026-W50",
+    "topics": [
+      "research",
+      "teaching",
+      "tools"
+    ],
+    "region": "GLOBAL",
+    "language": "en"
+  },
+  {
+    "id": "127acce47fbf528f",
+    "sourceId": "edweek",
+    "title": "Preparing Teachers for an AI-Heavy World",
+    "summaryOriginal": "Join this free virtual event tackling critical questions about how to prepare teachers to use AI responsibly and effectively.",
+    "titleZhTW": "教師備戰 AI 世代：技術與倫理雙軌並行",
+    "summaryZhTW": "教育學院正嘗試將 AI 技能納入師資培育，但技術演進速度過快，導致課程設計難以跟上。專家指出，現職教師專業發展缺乏實務操作與倫理判斷指引，學校必須在提升教學效率與防範濫用風險間取得平衡。",
+    "summarySource": "machine",
+    "url": "https://www.edweek.org/events/k-12-essentials-forum/preparing-teachers-for-an-ai-heavy-world",
+    "publishedAt": "2026-12-10T19:00:00.000Z",
+    "fetchedAt": "2026-12-14T01:14:47.069Z",
+    "issue": "2026-W50",
+    "topics": [
+      "teaching",
+      "tools",
+      "workforce"
+    ],
+    "region": "US",
+    "language": "en"
+  },
+  {
+    "id": "777710077b20bb2f",
+    "sourceId": "edweek",
+    "title": "Can This AI Tutor Turbocharge Math Learning? (Opinion)",
+    "summaryOriginal": "Teachers aren't needed for this math tutor, even when students stumble, says its creator.",
+    "titleZhTW": "AI 數學平台 Math Academy 以知識圖譜加速學習，學生每日 30-50 分鐘可跨年級進階",
+    "summaryZhTW": "Math Academy 聯合創辦人 Jason Roberts 表示，該平台非一般聊天機器人，而是建構在超過 5,000 個主題的專家知識圖譜上，能自動診斷學生缺口並指派最高效任務。目前已有超過 1 萬名用戶遍及 130 國，部分學生在每日一小時使用下，單學年完成多年級數學內容。Roberts 強調掌握基本運算與精準鷹架式教學是關鍵，並建議學校從少數認同教師試辦，再逐步擴大。",
+    "summarySource": "machine",
+    "url": "https://www.edweek.org/teaching-learning/opinion-can-this-ai-tutor-turbocharge-math-learning/2026/12",
+    "publishedAt": "2026-12-10T11:00:00.000Z",
+    "fetchedAt": "2026-12-14T01:14:47.069Z",
+    "issue": "2026-W50",
+    "topics": [
+      "tools",
+      "teaching",
+      "k12"
+    ],
+    "region": "US",
+    "language": "en"
+  },
+  {
+    "id": "6ee64952291a6846",
+    "sourceId": "edsurge",
+    "title": "Teaching AI With Empathy — and an Eye on the Future",
+    "summaryOriginal": "Two educators explain how they help students replace fear of AI with collaboration, critical thinking and workplace readiness.",
+    "titleZhTW": "教師以同理心教導 AI：從技能到人本連結",
+    "summaryZhTW": "阿拉巴馬州中學科學教師 Tina Lewis 結合生成式 AI 與社交情感學習，設計讓學生建立自信、合作與歸屬感的 STEM 體驗；密西根州高中電腦科教師 Heather Schram 則開發「理解並負責任地使用 AI」課程，引導學生從單純把 AI 當搜尋引擎，轉向掌握職場所需的 AI 協作技能。兩人參與 ISTE 與通用汽車合作的創新小組，發現學生對使用 AI 存有作弊恐懼，教師因而更強調同理心、給予彈性空間，並善用 Gemini Canvas、Gems 等工具讓 AI 成為學習夥伴，核心在於以人為本、連結真實世界。",
+    "summarySource": "machine",
+    "url": "https://www.edsurge.com/news/teaching-ai-with-empathy-and-an-eye-on-the-future",
+    "publishedAt": "2026-12-10T00:00:00.000Z",
+    "fetchedAt": "2026-12-14T01:14:47.069Z",
+    "issue": "2026-W50",
+    "topics": [
+      "k12",
+      "teaching",
+      "workforce"
+    ],
+    "region": "US",
+    "language": "en"
+  },
+  {
+    "id": "bea120b5b18dbab0",
+    "sourceId": "arxiv-cs-hc",
+    "title": "How Does AI-Empowered Socratic Questioning Influence Students' Trust and Reliance?",
+    "summaryOriginal": "Many students' blind trust in generative AI has raised concerns about over-reliance and cognitive offloading in AI-assisted learning. This study distinguishes between destructive trust and critical trust. Destructive trust refers to trusting AI primarily for its convenience, efficiency, or apparent effectiveness, which may lead to over-reliance and adverse learning outcomes. Critical trust, in…",
+    "titleZhTW": "蘇格拉底式提問 AI 代理能否培養學生的批判性信任？",
+    "summaryZhTW": "研究開發一個以蘇格拉底式提問取代直接給答案的 AI 代理，觀察 40 位研究生使用後的反應。問卷顯示學生信任度上升、感知易用度下降，但依賴程度無顯著變化；反思寫作則揭露學生出現主動認知投入，符合批判性信任而非破壞性信任的特徵。結果顯示此教學設計可能重塑 AI 輔助學習中信任與依賴的典型關係。",
+    "summarySource": "machine",
+    "url": "https://arxiv.org/abs/2612.14610",
+    "publishedAt": "2026-12-10T00:00:00.000Z",
+    "fetchedAt": "2026-12-14T01:14:47.069Z",
+    "issue": "2026-W50",
+    "topics": [
+      "teaching",
+      "tools",
+      "research"
+    ],
+    "region": "GLOBAL",
+    "language": "en"
+  },
+  {
+    "id": "d5ddc7dabfc143c5",
+    "sourceId": "arxiv-cs-hc",
+    "title": "Exploring Within-Semester Course Workload Trends",
+    "summaryOriginal": "Course workload shapes students' learning experiences in college. Analytics typically summarize workload at the course or semester level, such as through credit units. These measures obscure week-level variations in workload and their longitudinal trends. We produce week-level course load analytics to examine whether temporal workload reflects stable differences between courses, institution-wide…",
+    "titleZhTW": "研究揭示學期課程負荷每週波動模式，學科屬性為關鍵預測因子",
+    "summaryZhTW": "研究分析 52 位學生在 122 門課程的每週負荷評分，發現 54% 差異來自課程間差異，21% 來自同課程不同週次，心理負荷在學期初達峰值而時間負荷隨學期遞增。以學科分類與學期週次建立的模型，能將未見課程的週負荷預測誤差降低 22%，但加入 LMS 活動數據並無額外助益。結果提醒輔導人員與學生，規劃學期時應區分穩定的課程差異與共享的學期型態。",
+    "summarySource": "machine",
+    "url": "https://arxiv.org/abs/2612.14108",
+    "publishedAt": "2026-12-10T00:00:00.000Z",
+    "fetchedAt": "2026-12-14T01:14:47.069Z",
+    "issue": "2026-W50",
+    "topics": [
+      "higher-ed",
+      "research"
+    ],
+    "region": "GLOBAL",
+    "language": "en"
+  },
+  {
+    "id": "451bf57e5a85559b",
+    "sourceId": "microsoft-education",
+    "title": "AI for schools: What families and schools can expect from Microsoft",
+    "summaryOriginal": "This fall, Microsoft became the first AI provider to sign an enforceable National AI Safety and Privacy Standard with the American Federation of Teachers. Today we are building on that commitment and publishing “Understanding AI for Schools” a plain-language guide that explains how our education AI products work and what control schools have over them. The post AI for schools: What families and…",
+    "titleZhTW": null,
+    "summaryZhTW": null,
+    "summarySource": "source-verbatim",
+    "url": "https://blogs.microsoft.com/on-the-issues/2026/12/02/ai-for-schools-what-families-and-schools-can-expect-from-microsoft",
+    "publishedAt": "2026-12-09T16:45:29.000Z",
+    "fetchedAt": "2026-12-14T01:14:47.069Z",
+    "issue": "2026-W50",
+    "topics": [
+      "k12",
+      "teaching"
+    ],
+    "region": "GLOBAL",
+    "language": "en"
+  },
+  {
+    "id": "a79abcb71325d00e",
+    "sourceId": "ec-digital-education",
+    "title": "The STEAM Executive Panel",
+    "summaryOriginal": "The STEAM Executive Panel drennja Wed, 12/09/2026 - 11:20 With experts from business, education and training, and social partners, the STEAM Executive Panel provides strategic advice on STEM sectors and innovative STEAM approaches that support skills development. The STEAM Executive Panel advises the European Commission on ways to strengthen cooperation between education and training providers,…",
+    "titleZhTW": "歐盟成立 STEAM 行政專家小組 強化教育產業合作因應技能需求",
+    "summaryZhTW": "歐盟委員會成立 STEAM 行政專家小組，匯集企業、教育機構與社會夥伴代表，提供策略建議以強化 STEM 領域技能發展。專家小組將促進教育提供者與企業合作，提升各階段 STEM 參與度，並著重女性與女童的包容性。首場會議已於 2026 年 10 月 6 日舉行，預計 2027 年春季發布《STEAM 教育展望》報告，轉化策略為具體行動。",
+    "summarySource": "machine",
+    "url": "https://education.ec.europa.eu/focus-topics/stem/steam-executive-panel",
+    "publishedAt": "2026-12-09T10:20:15.000Z",
+    "fetchedAt": "2026-12-14T01:14:47.069Z",
+    "issue": "2026-W50",
+    "topics": [
+      "policy",
+      "workforce"
+    ],
+    "region": "EU",
+    "language": "en"
+  },
+  {
+    "id": "a31325b00a42c3a9",
+    "sourceId": "ec-digital-education",
+    "title": "Factsheet: STEM Education Strategic Plan",
+    "summaryOriginal": "Factsheet: STEM Education Strategic Plan drennja Wed, 12/09/2026 - 10:53 Go to document library list Factsheet: STEM Education Strategic Plan The implementation of this Strategic Plan will rely on the Recovery and Resilience Facility, Cohesion Policy Funds and Erasmus+, alongside other funds and instruments such as Horizon Europe, the Digital Europe programme and the Technical Support Instrument.…",
+    "titleZhTW": "歐盟發布 STEM 教育策略計畫 多項基金挹注資源",
+    "summaryZhTW": "歐盟委員會發布 STEM 教育策略計畫簡報，說明將透過復甦與韌性基金、凝聚政策基金、Erasmus+ 等現有工具，以及地平線歐洲、數位歐洲計畫與技術支援儀器等多元資金來源，共同支援計畫執行。",
+    "summarySource": "machine",
+    "url": "https://education.ec.europa.eu/resources-and-tools/documents/factsheet-stem-education-strategic-plan-0",
+    "publishedAt": "2026-12-09T09:53:53.000Z",
+    "fetchedAt": "2026-12-14T01:14:47.069Z",
+    "issue": "2026-W50",
+    "topics": [
+      "policy",
+      "workforce"
+    ],
+    "region": "EU",
+    "language": "en"
+  },
+  {
+    "id": "2c31d0c512cfe34a",
+    "sourceId": "edsurge",
+    "title": "How AI Can Help Students Improve Their Own Thinking",
+    "summaryOriginal": "As AI use grows, it will be increasingly important that students stop believing AI knows best and learn to question the answers in front of them.",
+    "titleZhTW": "AI 協助學生修正作業獲滿分，父親兼教育者卻憂心：學生是否真正內化判斷力？",
+    "summaryZhTW": "作者觀察兒子利用 AI 依評分規則檢視作業、修正疏漏並拿到滿分，雖肯定其善用工具求回饋，卻發現未詢問兒子如何確認 AI 判斷正確，擔憂學生可能只外包「覺察盲點」的能力，而非內化元認知技能。文章指出教育者應關注 AI 互動結束後，學生是否能自主發現類似缺口、產生好奇與追問，而非僅看當下成績。",
+    "summarySource": "machine",
+    "url": "https://www.edsurge.com/news/how-ai-can-help-students-to-improve-their-own-thinking",
+    "publishedAt": "2026-12-09T00:00:00.000Z",
+    "fetchedAt": "2026-12-14T01:14:47.069Z",
+    "issue": "2026-W50",
+    "topics": [
+      "teaching",
+      "tools",
+      "research"
+    ],
+    "region": "US",
+    "language": "en"
+  },
+  {
+    "id": "97440ed6898b41d2",
+    "sourceId": "edsurge",
+    "title": "AI Toys Are Entering Early Childhood. Where Is the Evidence That They Help Children Learn?",
+    "summaryOriginal": "Research raises questions about what young children learn when their stuffed animals start talking back.",
+    "titleZhTW": "AI 玩具進軍幼兒市場，學習成效仍缺乏實證",
+    "summaryZhTW": "劍橋大學研究觀察 3 至 5 歲兒童與生成式 AI 毛絨玩具 Gabbo 互動，發現玩具常誤解情緒、給出機械化回應，甚至打斷幼兒的象徵性假裝遊戲。現有文獻極少，無法證實此類玩具能促進語言、社交或情緒發展。專家建議家長陪伴共玩，並以「孩子實際帶走什麼能力」而非「玩多久」來評估教育價值。",
+    "summarySource": "machine",
+    "url": "https://www.edsurge.com/news/ai-toys-are-entering-early-childhood-where-is-the-evidence-that-they-help-children-learn",
+    "publishedAt": "2026-12-08T00:00:00.000Z",
+    "fetchedAt": "2026-12-14T01:14:47.069Z",
+    "issue": "2026-W50",
+    "topics": [
+      "k12",
+      "tools",
+      "research"
+    ],
+    "region": "US",
+    "language": "en"
+  },
+  {
+    "id": "014f13a88abd0c2b",
+    "sourceId": "microsoft-education",
+    "title": "Empowering active learning and creative thinking this Computer Science Education Week",
+    "summaryOriginal": "Explore how active, game-based learning can help students build critical thinking, creativity, and problem-solving skills as they develop AI literacy. The post Empowering active learning and creative thinking this Computer Science Education Week appeared first on Microsoft Education Blog.",
+    "titleZhTW": "微軟推認知優先 AI 素養：以 Minecraft 培養主動思考而非被動用工具",
+    "summaryZhTW": "微軟教育部落格針對電腦科學教育週提出「認知優先」觀點，強調在引入 AI 工具前，應先透過 Minecraft Education 等遊戲化體驗，讓學生經歷預測、觀察、診斷錯誤與再嘗試的主動學歷程。文章引用微軟與卡內基美隆大學研究指出，對自身能力有信心者較能批判性檢視 AI 輸出，因此教學重點應放在建立學生推理自信。教師可免費使用 Field Agent 教學與 Hour of AI 模組，並在 Elevate 平台取得認證，將 AI 素養從單一課室擴展至全校體系。",
+    "summarySource": "machine",
+    "url": "https://www.microsoft.com/en-us/education/blog/2026/12/empowering-active-learning-and-creative-thinking-this-computer-science-education-week",
+    "publishedAt": "2026-12-07T16:00:00.000Z",
+    "fetchedAt": "2026-12-14T01:14:47.069Z",
+    "issue": "2026-W50",
+    "topics": [
+      "workforce"
+    ],
+    "region": "GLOBAL",
+    "language": "en"
+  },
+  {
     "id": "cea1cd7c379cbc02",
     "sourceId": "ai4k12",
     "title": "LLMs Unplugged",
