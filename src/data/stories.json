@@ -1,5 +1,353 @@
 [
   {
+    "id": "6a24683a917dfbf9",
+    "sourceId": "edweek",
+    "title": "Our Most-Viewed Videos of 2026: AI, Algebra, and the Return of Cursive",
+    "summaryOriginal": "The videos that resonated with our audience covered an array of critically important issues in education.",
+    "titleZhTW": "教育週報2026年最受關注影音：AI、代數與書寫回歸",
+    "summaryZhTW": "Education Week 回顧2026年點閱最高的五支影音，主題涵蓋AI在教室的爭議、代數學習障礙、遊戲式學習，以及草寫書寫回歸。內容呈現教師、校長與學區領導如何權衡AI用於教學與行政，並介紹學校以診斷找出數學學習缺口、幼教以遊戲培養獨立性。閱讀與AI的影片則提醒，儘管對部分學生有潛力，研究結果不一致，教育者應審慎依賴科技。",
+    "summarySource": "machine",
+    "url": "https://www.edweek.org/teaching-learning/our-most-viewed-videos-of-2026-ai-algebra-and-the-return-of-cursive/2026/12",
+    "publishedAt": "2026-12-18T13:00:00.000Z",
+    "fetchedAt": "2026-12-21T01:09:13.976Z",
+    "issue": "2026-W51",
+    "topics": [
+      "teaching",
+      "tools"
+    ],
+    "region": "US",
+    "language": "en"
+  },
+  {
+    "id": "ea5b54c1f85d5f0c",
+    "sourceId": "inside-higher-ed",
+    "title": "An AI Agent Passed Her Class. This Adjunct Remains Focused on Education Access.",
+    "summaryOriginal": "An AI Agent Passed Her Class. This Adjunct Remains Focused on Education Access. kathryn.palmer… Fri, 12/18/2026 - 03:00 AM Inside Higher Ed spoke with the adjunct named in a New York Times opinion piece about AI agents and education. She said she thinks the author was unethical. Byline(s) Kathryn Palmer",
+    "titleZhTW": "AI代理寫論文通過課程 兼任教授仍以教育近用為先",
+    "summaryZhTW": "紐蘭大學兼任人類學教授 Amiee Flynn-Curran 的學生用 AI 代理寫論文，事後以《紐約時報》報導揭露，她曾把口語化文字評為「人味」回饋。她說訪談未先說明真實目的不符倫理，並稱自己仍以教育近用為先，不會因此改以懷疑態度面對學生，教學方式暫不變。",
+    "summarySource": "machine",
+    "url": "https://www.insidehighered.com/news/tech-innovation/artificial-intelligence/2026/12/18/professor-discusses-ai-agent-passed-her",
+    "publishedAt": "2026-12-18T08:00:00.000Z",
+    "fetchedAt": "2026-12-21T01:09:13.976Z",
+    "issue": "2026-W51",
+    "topics": [
+      "integrity",
+      "higher-ed",
+      "teaching"
+    ],
+    "region": "US",
+    "language": "en"
+  },
+  {
+    "id": "5118b6163ee92f74",
+    "sourceId": "inside-higher-ed",
+    "title": "Don’t Shoot the Messenger",
+    "summaryOriginal": "Don’t Shoot the Messenger Elizabeth Redden Fri, 12/18/2026 - 03:00 AM It’s not as if Riley Walz is the only person outsourcing his education to a bot. His essay, unwelcome as it may be, makes it harder for higher ed to ignore a serious problem. Byline(s) Nicholas Creel",
+    "titleZhTW": "AI代考取得線上學位 學者籲正視文憑價值危機",
+    "summaryZhTW": "一名軟體工程師在《紐約時報》撰文自述以AI代理取得認證線上大學學位，未自行修課或寫作業，AI甚至幫他通過現場口試，引發學界對本人與報社的憤怒。文章主張不應攻擊揭露問題的人，AI使作弊與蒙混成本大降，雇主可能拿到文憑卻缺乏相對知識技能，所有文憑價值都受損。作者認為線上課程因評量發生在機構無法掌控的螢幕後最受衝擊，線上學位憑證已難保證其宣稱，必須正視並修正現況。",
+    "summarySource": "machine",
+    "url": "https://www.insidehighered.com/opinion/views/2026/12/18/walz-essay-makes-ai-cheating-harder-ignore-opinion",
+    "publishedAt": "2026-12-18T08:00:00.000Z",
+    "fetchedAt": "2026-12-21T01:09:13.976Z",
+    "issue": "2026-W51",
+    "topics": [
+      "higher-ed",
+      "integrity"
+    ],
+    "region": "US",
+    "language": "en"
+  },
+  {
+    "id": "15507508e934464e",
+    "sourceId": "edsurge",
+    "title": "The Lesson I Didn’t Know I Was Teaching Future Teachers: The Hidden Curriculum of Instructional Decisions",
+    "summaryOriginal": "I am not a low-tech teacher. My preservice teachers use collaborative online documents, digital discussion boards and artificial intelligence (AI) tools in our university classroom. I want them to leave my courses prepared for teaching in modern K-12 classrooms and confident in navigating emerging technologies. But one afternoon, our Wi-Fi went out. Rather than waiting for it to come back, I…",
+    "titleZhTW": "斷網一堂課啟發師培教授：教準教師練習選擇教學工具",
+    "summaryZhTW": "一位師培教授在課堂斷網時改用海報紙與麥克筆，發現準教師討論更熱絡、學習更深入，之後許多人仍主動要求用紙筆。她反省自己過去總預設「用螢幕」，於是改為提供數位與手作選項、要求學生說明選用理由，並公開自己的教學決策，盼準教師學會依學習需求選擇工具，而非沿用預設。",
+    "summarySource": "machine",
+    "url": "https://www.edsurge.com/news/the-lesson-i-didnt-know-i-was-teaching-future-teachers-the-hidden-curriculum-of-instructional-decisions",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "fetchedAt": "2026-12-21T01:09:13.976Z",
+    "issue": "2026-W51",
+    "topics": [
+      "higher-ed",
+      "teaching"
+    ],
+    "region": "US",
+    "language": "en"
+  },
+  {
+    "id": "372432e5739f9af5",
+    "sourceId": "arxiv-cs-cy",
+    "title": "What Should Students of Machine Learning Still Learn?",
+    "summaryOriginal": "Introductory courses in machine learning were designed for a time in which students applied, and in part implemented, methods themselves. Since 2025, AI agents can carry out this work on their own. We argue that understanding stays, producing shrinks and judging grows, where judging comprises setting the goal of an analysis, checking its result and answering for it. To see where courses start…",
+    "titleZhTW": "AI 代理時代的機器學習入門課該教什麼？德國 224 門課程普查",
+    "summaryZhTW": "作者主張當 AI 代理能自行完成實作，教學重心應從產出轉向理解與判斷，包括設定分析目標、檢查結果並為其負責。普查德國 134 所公立機構 224 門入門模組發現，59% 有明列產出目標的模組未要求評估或解讀結果，25% 不要求任何須通過的實作。作者據此提出實作五原則，如學校提供所有學生相同代理，且通過與否取決於不依賴代理的討論。",
+    "summarySource": "machine",
+    "url": "https://arxiv.org/abs/2612.28743",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "fetchedAt": "2026-12-21T01:09:13.976Z",
+    "issue": "2026-W51",
+    "topics": [
+      "higher-ed",
+      "teaching"
+    ],
+    "region": "GLOBAL",
+    "language": "en"
+  },
+  {
+    "id": "efa260b815c1dfd4",
+    "sourceId": "arxiv-cs-cy",
+    "title": "Attitudinal and Behavioral Correlates of Verbatim AI-Output Submission: A Survey of 535 Japanese University Students",
+    "summaryOriginal": "Generative artificial intelligence (AI) can complete many assignments intended for beginner and intermediate language learners. In August 2025, we conducted an anonymous online survey of 535 Japanese university students who had used generative AI for foreign language learning. Overall, 36.3% reported submitting unedited AI output as their answer to a foreign language assignment. This figure…",
+    "titleZhTW": "日本535名大學生調查：36.3%曾直接提交AI生成的外語作業答案",
+    "summaryZhTW": "2025年8月調查535名用生成式AI學外語的日本大學生，36.3%曾提交未修改的AI輸出作為作業答案，高於英、美、義、日一般課業調查的0.3%至25.8%，但取樣與問法不同限制比較。296份完整樣本的迴歸顯示，更信任AI、更常比較工具輸出、AI不可用時更焦慮，與直接提交機率較高相關；受訪者稱原因是時間壓力、未明文禁止及獨立完成有困難。研究指這對作業設計、明確AI政策與歷程性評量有啟示。",
+    "summarySource": "machine",
+    "url": "https://arxiv.org/abs/2612.27893",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "fetchedAt": "2026-12-21T01:09:13.976Z",
+    "issue": "2026-W51",
+    "topics": [
+      "higher-ed",
+      "integrity",
+      "research"
+    ],
+    "region": "GLOBAL",
+    "language": "en"
+  },
+  {
+    "id": "72b6fc214ffc8e35",
+    "sourceId": "arxiv-cs-hc",
+    "title": "How is AI Relevant to My Future Career? Students' Perceptions of AI Capabilities, Limitations, Ethics, and Human-AI Collaboration Across Career Fields",
+    "summaryOriginal": "How do young people see artificial intelligence (AI) fitting into their future careers? We examined surveys from 399 students in grades 7-12 at five U.S. schools before and after a two-hour lesson about AI. Students rated AI's connection to seven career fields and explained its role in fields that interested them. Ratings changed little overall, with the largest decrease in science, technology,…",
+    "titleZhTW": "學生如何看待AI與未來職涯？調查顯示各領域角色界線不同",
+    "summaryZhTW": "美國五所學校399名7至12年級學生在兩小時AI課程前後接受調查，對AI與七個職涯領域關聯的評分整體變化不大，STEM領域降幅最大。考慮商業與STEM職涯的學生傾向認為AI角色廣泛、限制少；考慮醫療、藝術、技職與面向公眾領域的學生，則在病人照護、創作作者身分、實作工作與影響人的決策上畫出較清楚界線。研究建議AI素養教育應協助學生批判性評估AI與自身未來職涯的關聯。",
+    "summarySource": "machine",
+    "url": "https://arxiv.org/abs/2612.28477",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "fetchedAt": "2026-12-21T01:09:13.976Z",
+    "issue": "2026-W51",
+    "topics": [
+      "higher-ed",
+      "workforce"
+    ],
+    "region": "GLOBAL",
+    "language": "en"
+  },
+  {
+    "id": "94302ca6cf5e9958",
+    "sourceId": "arxiv-cs-hc",
+    "title": "NoticeMore: Human-GenAI Co-Reflection on Classroom Challenges and Teachers' Blind Spots",
+    "summaryOriginal": "Teachers' interpretations of classroom difficulties shape how they respond, yet their initial accounts may overlook relevant perspectives. We designed NoticeMore, a Human--GenAI co-reflection system that generates potential blind spots for teachers to evaluate and explore. In an exploratory study of 70 reflection sessions from 37 teachers, teachers rated 81.3% of blind-spot cards as at least…",
+    "titleZhTW": "人機共思系統協助教師看見課堂盲點",
+    "summaryZhTW": "研究設計「NoticeMore」人機共思系統，生成可能的教學盲點供教師評估與探索；在37位教師、70次反思會談中，教師評定81.3%的盲點卡至少部分符合。評估符合度的過程本身成為反思，教師會對照課堂經驗、指出AI漏看之處，並重新思考困難成因與下一步。教師希望支持能貼近學生、學科與課堂情境，資深教師有時希望較少鷹架與不同協作角色，顯示AI觀點應作為可檢視的對象，專業判斷仍居核心。",
+    "summarySource": "machine",
+    "url": "https://arxiv.org/abs/2612.28468",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "fetchedAt": "2026-12-21T01:09:13.976Z",
+    "issue": "2026-W51",
+    "topics": [
+      "teaching",
+      "tools"
+    ],
+    "region": "GLOBAL",
+    "language": "en"
+  },
+  {
+    "id": "d9f87269710aab99",
+    "sourceId": "mit-news-education",
+    "title": "A day in the life of MBA student Deanna Gutierrez",
+    "summaryOriginal": "Her time as an 8th-grade history teacher inspired her to pursue an MBA so she can work to expand access to education and health care.",
+    "titleZhTW": "前國中歷史教師讀MBA，投入AI助教新創改善教師負擔",
+    "summaryZhTW": "MIT Sloan MBA學生Deanna Gutierrez曾任八年級歷史教師，疫情期間目睹資源與不平等壓力，決定透過MBA擴大教育與醫療影響。她參與Disciplined Entrepreneurship lab，與AI教育新創Homeroom Hero合作，協助學校夥伴連結與生態系盤點，推動試辦計畫。此案例顯示教育現場經驗如何轉化為以AI減輕教師負擔的創業實作。",
+    "summarySource": "machine",
+    "url": "https://news.mit.edu/2026/day-life-mba-student-deanna-gutierrez-1217",
+    "publishedAt": "2026-12-17T20:25:00.000Z",
+    "fetchedAt": "2026-12-21T01:09:13.976Z",
+    "issue": "2026-W51",
+    "topics": [
+      "tools",
+      "teaching",
+      "k12"
+    ],
+    "region": "US",
+    "language": "en"
+  },
+  {
+    "id": "5a1ca8feb48caddf",
+    "sourceId": "e-estonia",
+    "title": "Estonia targets AI training for 100,000 people by the end of 2027",
+    "summaryOriginal": "Estonia’s Eesti.ai programme aims to involve 100,000 residents in AI training by the end of 2027 while expanding AI use across government and business. Estonia’s national artificial-intelligence programme Eesti.ai aims to involve 100,000 residents in AI training by the end of 2027, while creating the conditions for more systematic AI adoption across the public sectorread more The post Estonia…",
+    "titleZhTW": "愛沙尼亞目標2027年底前培訓10萬人AI技能",
+    "summaryZhTW": "愛沙尼亞政府辦公室的Eesti.ai計畫以2027年底前讓10萬名居民接受AI培訓為目標，同時推動公部門與企業更系統化採用AI。計畫自1月成立以來已在六大領域啟動15項專案，下一階段將從個別試辦轉向建立能力、流程與營運條件。官方並將AI連結到人口老化、勞動力不成長與國際競爭等壓力，期望提升生產力與公共部門效率。",
+    "summarySource": "machine",
+    "url": "https://e-estonia.com/estonia-targets-ai-training-for-100000-people-by-the-end-of-2027",
+    "publishedAt": "2026-12-17T11:09:50.000Z",
+    "fetchedAt": "2026-12-21T01:09:13.976Z",
+    "issue": "2026-W51",
+    "topics": [
+      "workforce",
+      "policy"
+    ],
+    "region": "EE",
+    "language": "en"
+  },
+  {
+    "id": "6cefd3fded918e71",
+    "sourceId": "pansci",
+    "title": "青年創意翻轉城市！第七屆「有事青年行動競賽」在嘉玩出永續新公式",
+    "summaryOriginal": "嘉義市政府舉辦第七屆「有事青年行動競賽」，以「在嘉，玩出新公式！」為主題，分為青年「議題實踐組」與國中生「創新競賽組」，共19組團隊挺進決賽。團隊透過行動基金與業師培力，結合AI科技、藝術、在地文化與環境永續提出解方與互動裝置，將日常觀察化為城市共創的力量。",
+    "titleZhTW": "嘉義市有事青年行動競賽 19組團隊展現城市創新能量",
+    "summaryZhTW": "嘉義市政府推動有事青年行動競賽，分議題實踐組與創新競賽組，共19組入圍決賽，7組獲7萬元行動基金、12組國中團隊各獲6,000元實作支持。團隊以AI科技教育、虛擬試穿、在地文化與互動裝置等提案回應地方議題，並透過培力課程與市集交流，讓青年從觀察轉為行動。原文為嘉義市政府廣告。",
+    "summarySource": "machine",
+    "url": "https://pansci.asia/archives/383028",
+    "publishedAt": "2026-12-17T05:42:05.000Z",
+    "fetchedAt": "2026-12-21T01:09:13.976Z",
+    "issue": "2026-W51",
+    "topics": [
+      "k12",
+      "teaching"
+    ],
+    "region": "TW",
+    "language": "zh-tw"
+  },
+  {
+    "id": "884e3de5d0bb0058",
+    "sourceId": "edsurge",
+    "title": "After Reading and Writing: Why the Essay Was Always a Proxy for Something Else",
+    "summaryOriginal": "Assignments that stretch student thinking must change at the pace of technology.",
+    "titleZhTW": "從拼圖到論文：AI 時代高教該重新思考閱讀與寫作評量",
+    "summaryZhTW": "作者主張，長篇閱讀與寫作作業原本是衡量批判思考的替代指標；隨著 AI 普及，學生專注力下降，且 AI 輔助寫作雖詞彙較好卻創造性較低，因此僅加碼傳統作業並不足夠。評量應從成品轉向寫作過程，例如口頭答辯、說明思考歷程，並在學生已掌握技能後，用 AI 生成反論或提問來練習批判分析。",
+    "summarySource": "machine",
+    "url": "https://www.edsurge.com/news/after-reading-and-writing-why-the-essay-was-always-a-proxy-for-something-else",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "fetchedAt": "2026-12-21T01:09:13.976Z",
+    "issue": "2026-W51",
+    "topics": [
+      "higher-ed",
+      "teaching",
+      "integrity"
+    ],
+    "region": "US",
+    "language": "en"
+  },
+  {
+    "id": "efc6550d339ef04f",
+    "sourceId": "google-education",
+    "title": "Providing schools and parents controls for AI products",
+    "summaryOriginal": "We’ve heard clearly from educators, parents, and policymakers that schools and families want more control over AI products for students.",
+    "titleZhTW": "Google 將讓學校與家長選擇關閉搜尋 AI 功能",
+    "summaryZhTW": "Google 表示，未來數月全球 K-12 學校管理者可選用不含 AI Overviews、AI Mode 與 Lens 的 Search 版本，家長也能透過 Family Link 在家中為孩子帳號做相同設定。學校可依年級等分組自行決定是否啟用 AI 功能，並在管理設定中調整；Gemini 對學校仍預設關閉。Google 同時試行 Guided Learning，逐步引導學生解決作業問題。",
+    "summarySource": "machine",
+    "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls",
+    "publishedAt": "2026-12-16T16:16:00.000Z",
+    "fetchedAt": "2026-12-21T01:09:13.976Z",
+    "issue": "2026-W51",
+    "topics": [
+      "k12"
+    ],
+    "region": "GLOBAL",
+    "language": "en"
+  },
+  {
+    "id": "08785041823264c8",
+    "sourceId": "edsurge",
+    "title": "What AI Can’t Measure: Building Belonging in a New Kind of School",
+    "summaryOriginal": "Preparing students for an AI-driven future requires prioritizing connection and community over metrics and proficiency.",
+    "titleZhTW": "新設微型學校以歸屬感為先，回應AI時代學習意義",
+    "summaryZhTW": "威明頓 Freire Charter School 新設八年級微型學校，採1比7師生比，主張先讓學生感受歸屬與安全，再談AI技能。學生在每週調查中要求減少學術App、增加創意課程，學校也以消防韌性城市專題取代單純科技訓練。校方坦言，出席率與考試等合規指標，和他們想量測的歸屬感之間存在拉扯。",
+    "summarySource": "machine",
+    "url": "https://www.edsurge.com/news/what-ai-cant-measure-building-belonging-in-a-new-kind-of-school",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "fetchedAt": "2026-12-21T01:09:13.976Z",
+    "issue": "2026-W51",
+    "topics": [
+      "k12",
+      "workforce"
+    ],
+    "region": "US",
+    "language": "en"
+  },
+  {
+    "id": "a57743fe53a6262f",
+    "sourceId": "edsurge",
+    "title": "Google Reverses Course and Will Allow Schools to Separate AI from Search",
+    "summaryOriginal": "The tech giant will change its policy, and pay $1 billion, as part of a settlement agreement with the FTC over its handling of AI features on ...",
+    "titleZhTW": "Google逆轉政策 允學校分開AI與搜尋",
+    "summaryZhTW": "Google宣布未來數月讓全球K-12學校管理者使用不含AI Overviews、AI Mode與Lens的搜尋版本，家長也可透過Family Link為孩子帳號設定。此舉回應教育團體與國會壓力，並配合FTC就兒童隱私與Gemini預設開啟問題達成的10億美元和解；Gemini對學校仍預設關閉，學校可依年級等分組選擇搜尋體驗。",
+    "summarySource": "machine",
+    "url": "https://www.edsurge.com/news/google-reverses-course-and-will-allow-schools-to-separate-ai-from-search",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "fetchedAt": "2026-12-21T01:09:13.976Z",
+    "issue": "2026-W51",
+    "topics": [
+      "k12",
+      "policy",
+      "tools"
+    ],
+    "region": "US",
+    "language": "en"
+  },
+  {
+    "id": "0e044120c8b2b286",
+    "sourceId": "edsurge",
+    "title": "New Research Reveals What It Really Takes to Reach Students and Families",
+    "summaryOriginal": "Two conversations about the latest education research and the difference between sending something and making a real connection.",
+    "titleZhTW": "研究：家校溝通落差與AI融入數學題的實務挑戰",
+    "summaryZhTW": "研究指出，八成學區領導認為家庭滿意學校溝通，但僅56%家庭認同；家長希望收到針對自己孩子的即時資訊，而非通用訊息。另七位中學數學教師用ChatGPT把題目連到學生興趣，發現AI常出錯且需教師把關，研究者也憂心許多AI工具缺乏實證。",
+    "summarySource": "machine",
+    "url": "https://www.edsurge.com/news/new-research-reveals-what-it-really-takes-to-reach-students-and-families",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "fetchedAt": "2026-12-21T01:09:13.976Z",
+    "issue": "2026-W51",
+    "topics": [
+      "research",
+      "teaching"
+    ],
+    "region": "US",
+    "language": "en"
+  },
+  {
+    "id": "bc3e5781404de0ff",
+    "sourceId": "edsurge",
+    "title": "Pressure Mounts on Google to Allow Schools to Opt Out of AI Features",
+    "summaryOriginal": "Over 50 educational organizations send a letter urging action, and a senator calls for a congressional inquiry.",
+    "titleZhTW": "53個教育團體籲Google允許學校停用AI搜尋",
+    "summaryZhTW": "53個教育團體致函Google，要求讓學校能停用AI搜尋結果而保留搜尋；此前Google宣布封鎖AI功能者將失去搜尋。團體促請暫停推出Workspace for Education新功能、與教育界舉行傾聽會議並公開後續作為，另有參議員要求主管機關調查。",
+    "summarySource": "machine",
+    "url": "https://www.edsurge.com/news/pressure-mounts-on-google-to-allow-schools-to-opt-out-of-ai-features",
+    "publishedAt": "2026-12-14T00:00:00.000Z",
+    "fetchedAt": "2026-12-21T01:09:13.976Z",
+    "issue": "2026-W51",
+    "topics": [
+      "policy",
+      "k12",
+      "tools"
+    ],
+    "region": "US",
+    "language": "en"
+  },
+  {
+    "id": "009460dc4c5d3ef2",
+    "sourceId": "edsurge",
+    "title": "Parents Who Distrust AI in Classrooms Have a Point. Here’s the Bar Edtech Should Clear.",
+    "summaryOriginal": "Vendors should have to prove their AI products improve learning, protect student data and leave teachers in charge.",
+    "titleZhTW": "Edtech 執行長：家長對課堂AI的疑慮有理，業界應拉高門檻",
+    "summaryZhTW": "一位教育科技公司執行長撰文指出，家長對課堂科技與AI的擔憂有其道理，舉證責任在業者身上。他主張AI進入校園須符合四項標準：以學習成效而非使用熱度證明價值、不取代教師與同儕互動、學生隱私與安全優先、以及AI提出的教學建議須有可追溯的證據。教師與學生時間珍貴，每一分鐘使用科技都應帶來學習效益。",
+    "summarySource": "machine",
+    "url": "https://www.edsurge.com/news/parents-who-distrust-ai-in-classrooms-have-a-point-heres-the-bar-edtech-should-clear",
+    "publishedAt": "2026-12-14T00:00:00.000Z",
+    "fetchedAt": "2026-12-21T01:09:13.976Z",
+    "issue": "2026-W51",
+    "topics": [
+      "k12",
+      "tools",
+      "policy"
+    ],
+    "region": "US",
+    "language": "en"
+  },
+  {
     "id": "ca41454c24261453",
     "sourceId": "edweek",
     "title": "More High Schools Offer AI and Computer Science Courses, But Few Students Enroll",
