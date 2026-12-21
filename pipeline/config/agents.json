@@ -6,7 +6,7 @@
       {
         "id": "nvidia",
         "baseUrl": "https://integrate.api.nvidia.com/v1",
-        "model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
         "apiKeyEnv": ["AI_EDU_API_KEY", "NVIDIA_API_KEY"],
         "reasoningEffort": "none",
         "jsonMode": "json-schema"
